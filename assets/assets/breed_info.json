@@ -583,7 +583,7 @@
    [
     "assets/breeds/labrador_7.jpg",
     "Снег — тоже радость",
-    "Original author Hand, edit by Pharaoh Hound",
+    "Hand",
     "CC BY 2.5",
     "https://commons.wikimedia.org/wiki/File:Labrador_Retriever_snow.jpg"
    ]
@@ -658,7 +658,7 @@
    [
     "assets/breeds/gsd_1.jpg",
     "Ринг на Вестминстерской выставке",
-    "Flickr user IsiaT",
+    "IsiaT (Flickr)",
     "CC BY-SA 2.0",
     "https://commons.wikimedia.org/wiki/File:German_Shepherds_WKC_dogshow.jpg"
    ],
@@ -1024,7 +1024,7 @@
    [
     "assets/breeds/husky_3.jpg",
     "Глаза разного цвета",
-    "user:Przykuta, corrected by Pharaoh Hound",
+    "Przykuta",
     "CC BY 2.5",
     "https://commons.wikimedia.org/wiki/File:Siberian_Husky_heterchromia_edit.jpg"
    ],
@@ -1289,6 +1289,1176 @@
     "Skest",
     "CC BY-SA 3.0",
     "https://commons.wikimedia.org/wiki/File:RusskiyToyAusgewachsen.JPG"
+   ]
+  ]
+ },
+ "Золотистый ретривер": {
+  "tag": "голден",
+  "about": [
+   "Золотистый ретривер выведен в Шотландии во второй половине XIX века лордом Твидмаусом. Нужен был охотничий пёс, который мягко, не повреждая, приносит подстреленную птицу — в том числе из воды.",
+   "Добрый, терпеливый, жизнерадостный и очень послушный. Голден обожает людей, детей и других животных, легко учится. Работает собакой-поводырём, терапевтом, спасателем.",
+   "Отличный семейный пёс для активных людей: любит долгие прогулки, плавание и игры с апортом. Без нагрузки скучает, склонен к полноте. Шерсть линяет — нужно регулярно вычёсывать.",
+   "Рост кобелей 56–61 см, сук 51–56 см. Окрас — любые оттенки золотого или кремового, без красного и махагонового. Шерсть прямая или волнистая, с густым водоотталкивающим подшёрстком."
+  ],
+  "traits": {
+   "size": "Крупная",
+   "height": "51–61 см",
+   "weight": "25–36 кг",
+   "minutesPerDay": 90,
+   "energy": 4,
+   "smarts": 5,
+   "beginner": 5,
+   "alone": 2,
+   "flat": 3,
+   "kids": 5,
+   "grooming": 3,
+   "forWhom": [
+    "Семьям с детьми",
+    "Новичкам — голден послушный и мягкий",
+    "Тем, кто любит природу, воду и долгие прогулки"
+   ],
+   "notFor": [
+    "Тем, кому нужен охранник",
+    "Если собака будет подолгу одна",
+    "Если не хочется убирать шерсть"
+   ]
+  },
+  "goods": [
+   [
+    "🎾",
+    "Апорт и мячи",
+    "Ретриверы любят приносить"
+   ],
+   [
+    "🪮",
+    "Пуходёрка",
+    "Для густой шерсти"
+   ],
+   [
+    "🦺",
+    "Жилет для плавания",
+    "Обожают воду"
+   ],
+   [
+    "🧩",
+    "Медленная миска",
+    "Против переедания"
+   ],
+   [
+    "🛏",
+    "Большая лежанка",
+    "Размер L–XL"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/golden_0.jpg",
+    "Голден",
+    "Kintaiyo",
+    "CC BY 3.0",
+    "https://commons.wikimedia.org/wiki/File:Golden_Retriever_Hund_Dog.JPG"
+   ],
+   [
+    "assets/breeds/golden_1.jpg",
+    "Какие бывают окрасы?",
+    "Canarian",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Golden-cream.jpg"
+   ],
+   [
+    "assets/breeds/golden_2.jpg",
+    "На World Dog Show в Амстердаме",
+    "Ymnes",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:World_Dog_Show,_Amsterdam,_2018_-_16.JPG"
+   ],
+   [
+    "assets/breeds/golden_3.jpg",
+    "Собака-помощник",
+    "Pleple2000",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Pies_asystuj%C4%85cy_golden_retriever_2009_pl.jpg"
+   ],
+   [
+    "assets/breeds/golden_4.jpg",
+    "Соревнования по послушанию",
+    "Pleple2000",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Wystawa_ps%C3%B3w_Rybnik_k._pos%C5%82usze%C5%84stwa_04.10.2009_pl.jpg"
+   ],
+   [
+    "assets/breeds/golden_5.jpg",
+    "Аджилити",
+    "Ron Armstrong",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Golden_Retriever_agility_jump.jpg"
+   ],
+   [
+    "assets/breeds/golden_6.jpg",
+    "Груминг перед выставкой",
+    "Flickr user Kent Wang",
+    "CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:Golden_Retriever_show.jpg"
+   ],
+   [
+    "assets/breeds/golden_7.jpg",
+    "Щенки, 16 недель",
+    "Johannnes89",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Golden_Retriever_Puppy_2012_01.jpg"
+   ]
+  ]
+ },
+ "Самоедская собака": {
+  "tag": "самоед",
+  "about": [
+   "Самоедская собака — древняя порода Северной России и Сибири. Её веками держали ненцы и другие северные народы: самоеды пасли оленей, возили нарты и грели хозяев в чумах.",
+   "Дружелюбный, весёлый и общительный пёс со знаменитой «самоедской улыбкой». Любит людей и детей, охраняет плохо. Независимый, иногда упрямый, но ласковый.",
+   "Самоеду нужно много движения — прогулки, бег, ездовой спорт. Летом в жару ему тяжело. Белоснежная двойная шерсть почти не пахнет, но линяет обильно и требует вычёсывания.",
+   "Рост кобелей 54–60 см, сук 50–56 см. Окрас — чисто-белый, кремовый или белый с бисквитными отметинами. Хвост закинут на спину, губы с приподнятыми уголками — та самая улыбка."
+  ],
+  "traits": {
+   "size": "Средняя",
+   "height": "50–60 см",
+   "weight": "17–30 кг",
+   "minutesPerDay": 120,
+   "energy": 4,
+   "smarts": 4,
+   "beginner": 3,
+   "alone": 2,
+   "flat": 3,
+   "kids": 5,
+   "grooming": 5,
+   "forWhom": [
+    "Активным семьям с детьми",
+    "Любителям зимних прогулок и ездового спорта",
+    "Жителям прохладного климата и частного дома"
+   ],
+   "notFor": [
+    "Тем, кто не готов вычёсывать шерсть",
+    "Если собака будет подолгу одна",
+    "Если раздражает лай и вой"
+   ]
+  },
+  "goods": [
+   [
+    "🪮",
+    "Пуходёрка и гребень",
+    "Для белой шубы"
+   ],
+   [
+    "🧴",
+    "Шампунь для белой шерсти",
+    "Чтобы сияла"
+   ],
+   [
+    "🛷",
+    "Ездовая шлейка",
+    "Каникросс и нарты"
+   ],
+   [
+    "❄️",
+    "Охлаждающий коврик",
+    "Летом жарко"
+   ],
+   [
+    "🧩",
+    "Игрушка-головоломка",
+    "Против скуки"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/samoyed_0.jpg",
+    "Самоед",
+    "Michael Neufeld",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Samojedenr%C3%BCde.jpg"
+   ],
+   [
+    "assets/breeds/samoyed_1.jpg",
+    "Ринг на World Dog Show в Амстердаме",
+    "Ymnes",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:World_Dog_Show,_Amsterdam,_2018_-_14.JPG"
+   ],
+   [
+    "assets/breeds/samoyed_2.jpg",
+    "Лучший щенок группы",
+    "Canarian",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Samoyed-dog.jpg"
+   ],
+   [
+    "assets/breeds/samoyed_3.jpg",
+    "На выставке AKC",
+    "SheltieBoy",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:1AKC_Samoyed_Dog_Show_2011.jpg"
+   ],
+   [
+    "assets/breeds/samoyed_4.jpg",
+    "Друг детей",
+    "Jrego",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:Samoieda_02.JPG"
+   ],
+   [
+    "assets/breeds/samoyed_5.jpg",
+    "Бег по снегу",
+    "Johnjptraynor",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Sii_-_Samoyed_in_Snow.jpg"
+   ],
+   [
+    "assets/breeds/samoyed_6.jpg",
+    "Самоед Эдварда Мунка на картине",
+    "Edvard Munch",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:Munch_-_Woman_with_Samoyed,_1929%E2%80%931930,_MM.M.00025.jpg"
+   ],
+   [
+    "assets/breeds/samoyed_7.jpg",
+    "Щенок",
+    "Ruerd Kroon",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Samoyed_puppy.jpg"
+   ]
+  ]
+ },
+ "Бигль": {
+  "tag": "бигль",
+  "about": [
+   "Бигль — английская гончая. Стаями биглей охотились на зайцев, следуя за ними пешком, поэтому порода невысокая. Известна в Англии с XVI века.",
+   "Весёлый, добродушный и очень общительный. Бигль любит людей, детей и других собак — он ведь стайный. Но нос у него главный: учуяв след, может забыть обо всём на свете.",
+   "Нужны долгие прогулки и занятия, особенно для носа — поиск, следовая работа. Без нагрузки воет и грызёт. Обожает еду, легко толстеет. Без поводка в городе отпускать рискованно.",
+   "Рост 33–40 см, вес около 9–14 кг. Окрасы гончих: чаще всего трёхцветный — чёрный, рыжий, белый; бывают двухцветные. Кончик хвоста обязательно белый."
+  ],
+  "traits": {
+   "size": "Малая",
+   "height": "33–40 см",
+   "weight": "9–14 кг",
+   "minutesPerDay": 90,
+   "energy": 4,
+   "smarts": 3,
+   "beginner": 3,
+   "alone": 2,
+   "flat": 3,
+   "kids": 5,
+   "grooming": 1,
+   "forWhom": [
+    "Активным семьям с детьми",
+    "Тем, у кого уже есть собака",
+    "Любителям загородных прогулок"
+   ],
+   "notFor": [
+    "Тем, кто ждёт идеального послушания",
+    "Если раздражает лай и вой",
+    "Если собака будет подолгу одна"
+   ]
+  },
+  "goods": [
+   [
+    "👃",
+    "Нюхательный коврик",
+    "Работа для носа"
+   ],
+   [
+    "🧩",
+    "Медленная миска",
+    "Бигли — обжоры"
+   ],
+   [
+    "📍",
+    "GPS-трекер",
+    "Уходят по следу"
+   ],
+   [
+    "🦮",
+    "Шлейка",
+    "Тянут на поводке"
+   ],
+   [
+    "🦴",
+    "Прочные игрушки",
+    "Любят грызть"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/beagle_0.jpg",
+    "Бигль",
+    "Slyronit",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:A_Beagle_sitting_next_to_dog_food.jpg"
+   ],
+   [
+    "assets/breeds/beagle_1.jpg",
+    "Уно — Best in Show Вестминстера 2008",
+    "Beth Nazario",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Uno_best_in_show_westminster_2008.jpg"
+   ],
+   [
+    "assets/breeds/beagle_2.jpg",
+    "Аджилити: прыжок",
+    "A. Buser",
+    "CC BY-SA 3.0 ch",
+    "https://commons.wikimedia.org/wiki/File:Agility_-_Sprung_Beagle_1.jpg"
+   ],
+   [
+    "assets/breeds/beagle_3.jpg",
+    "Выставка Национального клуба биглей Америки",
+    "Harris &amp; Ewing, photographer",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:NATIONAL_BEAGLE_CLUB_OF_AMERICA._HOUND_SHOW_LCCN2016865943.jpg"
+   ],
+   [
+    "assets/breeds/beagle_4.jpg",
+    "Нос всегда в работе",
+    "Alan Shearman",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Beagle_Dog_Mayesbrook_Park_16th_March_2018_(52162659378).jpg"
+   ],
+   [
+    "assets/breeds/beagle_5.jpg",
+    "Дружит со всеми",
+    "Slyronit",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:A_Golden_Retriever_sniffing_a_Beagle_at_the_Dog_Park.jpg"
+   ],
+   [
+    "assets/breeds/beagle_6.jpg",
+    "Праздничный торт",
+    "Slyronit",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Beagle_eating_a_dog_cake.jpg"
+   ],
+   [
+    "assets/breeds/beagle_7.jpg",
+    "Щенок",
+    "Slyronit",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Beagle_puppy.jpg"
+   ]
+  ]
+ },
+ "Мопс": {
+  "tag": "мопс",
+  "about": [
+   "Мопс — одна из древнейших декоративных пород, родом из Китая. В XVI веке мопсы попали в Европу и стали любимцами королевских дворов. В FCI патронаж над породой у Великобритании.",
+   "Добродушный, весёлый и очень привязчивый компаньон. Мопс обожает хозяина, ходит за ним хвостом, ладит с детьми и другими животными. Почти не лает.",
+   "Долгих прогулок не нужно, но жару и духоту мопсы переносят тяжело: короткая морда мешает дышать. Важно следить за весом, чистить складки на морде и беречь глаза.",
+   "Идеальный вес — 6,3–8,1 кг, рост около 25–33 см. Окрасы: серебристый, абрикосовый, палевый с чёрной маской или полностью чёрный. Хвост закручен колечком."
+  ],
+  "traits": {
+   "size": "Малая",
+   "height": "25–33 см",
+   "weight": "6–8 кг",
+   "minutesPerDay": 30,
+   "energy": 2,
+   "smarts": 3,
+   "beginner": 5,
+   "alone": 3,
+   "flat": 5,
+   "kids": 5,
+   "grooming": 2,
+   "forWhom": [
+    "Жителям квартир",
+    "Новичкам и пожилым людям",
+    "Тем, кто не готов к долгим прогулкам"
+   ],
+   "notFor": [
+    "Жителям жарких мест без кондиционера",
+    "Тем, кто хочет бегать с собакой",
+    "Если важны недорогие ветеринарные расходы"
+   ]
+  },
+  "goods": [
+   [
+    "❄️",
+    "Охлаждающий коврик",
+    "Мопсы плохо переносят жару"
+   ],
+   [
+    "🧻",
+    "Салфетки для складок",
+    "Уход за мордой"
+   ],
+   [
+    "🦮",
+    "Шлейка",
+    "Не давит на горло"
+   ],
+   [
+    "🧥",
+    "Комбинезон",
+    "Короткая шерсть"
+   ],
+   [
+    "🧩",
+    "Медленная миска",
+    "Мопсы любят поесть"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/pug_0.jpg",
+    "Мопс",
+    "Mops_oct09.jpg: Dagur Brynjólfsson",
+    "CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:Mops_oct09_cropped2.jpg"
+   ],
+   [
+    "assets/breeds/pug_1.jpg",
+    "Лучший щенок на выставке CACIB в Таллине",
+    "Томасина",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Pug_in_Tallinn.JPG"
+   ],
+   [
+    "assets/breeds/pug_2.jpg",
+    "Парный конкурс в Таллине",
+    "Томасина",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Pair_Competition.JPG"
+   ],
+   [
+    "assets/breeds/pug_3.jpg",
+    "Аджилити: прыжок в кольцо",
+    "Andrea Arden",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:01_Pug_Dog_Agility.jpg"
+   ],
+   [
+    "assets/breeds/pug_4.jpg",
+    "Какие бывают окрасы?",
+    "Chenx064",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:SophieSavannahCards.jpg"
+   ],
+   [
+    "assets/breeds/pug_5.jpg",
+    "Уильям Хогарт и его мопс Трамп",
+    "William Hogarth",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:Self-portrait_with_a_Pug_Dog_(Tramp)_by_William_Hogarth.jpg"
+   ],
+   [
+    "assets/breeds/pug_6.jpg",
+    "Любимица на картине XIX века",
+    "Henry Bernard Chalon",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:Henry_Bernard_Chalon_-_A_favourite_Pug_bitch_(1802).jpg"
+   ],
+   [
+    "assets/breeds/pug_7.jpg",
+    "Щенок, 5 недель",
+    "carly ralph",
+    "CC BY 3.0",
+    "https://commons.wikimedia.org/wiki/File:Pugat5weeks.jpg"
+   ]
+  ]
+ },
+ "Пудель": {
+  "tag": "пудель",
+  "about": [
+   "Пудель — порода, закреплённая за Францией, хотя его предки были водяными собаками и помогали охотникам доставать дичь из воды. Знаменитая «львиная» стрижка когда-то защищала суставы и грудь в холодной воде.",
+   "Один из самых умных псов в мире. Пудель весёлый, внимательный, ласковый, легко учится и любит выступать — недаром он звезда цирка. Хорошо ладит с детьми.",
+   "Стандартному пуделю нужно больше движения, той и миниатюрный хорошо живут в квартире. Пудель почти не линяет, но шерсть растёт постоянно — нужна стрижка раз в 1–2 месяца.",
+   "Четыре размера: стандартный 45–60 см, средний 35–45, миниатюрный 28–35, той 24–28 см. Окрасы: чёрный, белый, коричневый, серый, абрикосовый и рыжий."
+  ],
+  "traits": {
+   "size": "От миниатюрной до крупной",
+   "height": "24–60 см",
+   "weight": "3–30 кг",
+   "minutesPerDay": 60,
+   "energy": 4,
+   "smarts": 5,
+   "beginner": 4,
+   "alone": 2,
+   "flat": 4,
+   "kids": 5,
+   "grooming": 5,
+   "forWhom": [
+    "Тем, кому важно, чтобы собака не линяла",
+    "Новичкам — пудель умный и послушный",
+    "Тем, кто хочет заниматься спортом и трюками"
+   ],
+   "notFor": [
+    "Тем, кто не готов к регулярной стрижке",
+    "Если собака будет подолгу одна",
+    "Тем, кто ищет охранника"
+   ]
+  },
+  "goods": [
+   [
+    "✂️",
+    "Груминг пуделя",
+    "Стрижка раз в 1–2 месяца"
+   ],
+   [
+    "🪮",
+    "Пуходёрка",
+    "Без колтунов"
+   ],
+   [
+    "🧴",
+    "Шампунь для кудрей",
+    "Для пышной шерсти"
+   ],
+   [
+    "🎯",
+    "Набор для трюков",
+    "Пудели любят учиться"
+   ],
+   [
+    "🦮",
+    "Шлейка",
+    "Для прогулок"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/poodle_0.jpg",
+    "Пудель",
+    "Canarian",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Poodle_Medium_black.jpg"
+   ],
+   [
+    "assets/breeds/poodle_1.jpg",
+    "Экспертиза на выставке в Стокгольме",
+    "Ascilto",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Poodle_Stockholm_Hundm%C3%A4ssa02.jpg"
+   ],
+   [
+    "assets/breeds/poodle_2.jpg",
+    "Укладка перед рингом",
+    "Nicholas Gemini",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:International_Dog_Show_2018_35.jpg"
+   ],
+   [
+    "assets/breeds/poodle_3.jpg",
+    "Какие бывают окрасы?",
+    "Don Ramey Logan",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Red_Standard_Poodle_Abigail_by_Don_Ramey_Logan.jpg"
+   ],
+   [
+    "assets/breeds/poodle_4.jpg",
+    "Шнурованная шерсть — тоже пудель",
+    "NatalieMaynor",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:A_Corded_Poodle_Dog_Show.jpg"
+   ],
+   [
+    "assets/breeds/poodle_5.jpg",
+    "Аджилити: прыжок",
+    "A. Buser",
+    "CC BY-SA 3.0 ch",
+    "https://commons.wikimedia.org/wiki/File:Agility_-_Sprung_K%C3%B6nigspudel.jpg"
+   ],
+   [
+    "assets/breeds/poodle_6.jpg",
+    "Той-пудель в Токио",
+    "Basile Morin",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Toy_Poodle_wearing_clothes_in_Tokyo.jpg"
+   ],
+   [
+    "assets/breeds/poodle_7.jpg",
+    "Щенок знакомится с малинуа",
+    "Timothy A. Gonsalves",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Mini_Poodle_Pup_Belgian_Malinois_Mysore_Apr23_R16_07313.jpg"
+   ]
+  ]
+ },
+ "Ши-тцу": {
+  "tag": "шитцу",
+  "about": [
+   "Ши-тцу пришёл из Тибета, а сложился при дворе китайских императоров. Его имя переводят как «собачка-лев». В FCI страна породы — Тибет, патронаж — Великобритания.",
+   "Ласковый, весёлый и общительный компаньон. Ши-тцу любит людей, ладит с детьми и другими животными, не агрессивен. Может быть упрямым, но учится с удовольствием за лакомство.",
+   "Отлично живёт в квартире, много гулять не нужно. Длинная шерсть почти не линяет, но путается — нужны ежедневное расчёсывание или короткая стрижка. В жару ему тяжело.",
+   "Рост до 27 см, вес 4,5–8 кг. Шерсть длинная и густая, чёлку завязывают хвостиком. Окрасы любые; белая проточина на лбу и белый кончик хвоста особенно ценятся."
+  ],
+  "traits": {
+   "size": "Миниатюрная",
+   "height": "до 27 см",
+   "weight": "4,5–8 кг",
+   "minutesPerDay": 30,
+   "energy": 2,
+   "smarts": 3,
+   "beginner": 5,
+   "alone": 3,
+   "flat": 5,
+   "kids": 4,
+   "grooming": 5,
+   "forWhom": [
+    "Жителям квартир",
+    "Новичкам и пожилым людям",
+    "Тем, кому важно, чтобы собака не линяла"
+   ],
+   "notFor": [
+    "Тем, кто не готов ухаживать за шерстью",
+    "Тем, кто хочет бегать с собакой",
+    "Жителям жарких мест без кондиционера"
+   ]
+  },
+  "goods": [
+   [
+    "🎀",
+    "Резинки для чёлки",
+    "Хвостик на макушке"
+   ],
+   [
+    "🪮",
+    "Расчёска с длинными зубьями",
+    "Каждый день"
+   ],
+   [
+    "✂️",
+    "Груминг",
+    "Короткая стрижка «щенок»"
+   ],
+   [
+    "🧴",
+    "Кондиционер для шерсти",
+    "Чтобы не путалась"
+   ],
+   [
+    "❄️",
+    "Охлаждающий коврик",
+    "Летом жарко"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/shihtzu_0.jpg",
+    "Ши-тцу",
+    "Marcelo RosaMelo",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:Shih_tzu_dog.jpg"
+   ],
+   [
+    "assets/breeds/shihtzu_1.jpg",
+    "Чемпион Швеции на выставке MyDOG",
+    "Svenska Mässan",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Grupp_9,_SHIH_TZU,_SE_UCH_Yung_Lo%E2%80%99s_Heartbeat_(24310212975).jpg"
+   ],
+   [
+    "assets/breeds/shihtzu_2.jpg",
+    "Лучший щенок на CACIB в Таллине",
+    "Томасина",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Shih_Tzu_in_Tallinn.JPG"
+   ],
+   [
+    "assets/breeds/shihtzu_3.jpg",
+    "«Собачка-лев»: откуда имя",
+    "Александр Байдуков",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Saint-Petersburg._The_mythical_lion_Shih_Tzu._The_garden_of_a_Buddhist_temple.jpg"
+   ],
+   [
+    "assets/breeds/shihtzu_4.jpg",
+    "Вдвоём веселее",
+    "DavidoJames",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Two_red_and_white_haired_shih_tzu_littermates.jpg"
+   ],
+   [
+    "assets/breeds/shihtzu_5.jpg",
+    "Помёт, 3 недели",
+    "IrinaOnt",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:The_Shih_tzu_crew.JPG"
+   ],
+   [
+    "assets/breeds/shihtzu_6.jpg",
+    "Щенок",
+    "Jim Winstead",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Shih_Tzu_puppy_-_20070802.jpg"
+   ],
+   [
+    "assets/breeds/shihtzu_7.jpg",
+    "В машине — спокойно",
+    "LluviaSilente",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Shih_tzu_en_coche.jpg"
+   ]
+  ]
+ },
+ "Бордер-колли": {
+  "tag": "бордер",
+  "about": [
+   "Бордер-колли — пастушья собака с границы Англии и Шотландии, отсюда и название: border — граница. Её отбирали не по красоте, а по рабочим качествам — умению собирать стадо овец.",
+   "Самая умная собака в мире по многим рейтингам. Невероятно быстрая, внимательная и трудолюбивая. Живёт ради работы с человеком и легко учит десятки команд.",
+   "Бордер-колли нужны каждый день нагрузка и задания — аджилити, фрисби, послушание, пастьба. Без этого «пасёт» детей, машины и кошек, становится тревожной и разрушительной.",
+   "Рост кобелей около 53 см, суки немного ниже, вес 14–20 кг. Шерсть гладкая или умеренно длинная. Окрасов много, но белый не должен преобладать — чаще всего чёрно-белый."
+  ],
+  "traits": {
+   "size": "Средняя",
+   "height": "48–56 см",
+   "weight": "14–20 кг",
+   "minutesPerDay": 150,
+   "energy": 5,
+   "smarts": 5,
+   "beginner": 2,
+   "alone": 1,
+   "flat": 2,
+   "kids": 4,
+   "grooming": 3,
+   "forWhom": [
+    "Тем, кто хочет заниматься с собакой спортом",
+    "Активным людям с большим запасом времени",
+    "Жителям частного дома"
+   ],
+   "notFor": [
+    "Новичкам и занятым людям",
+    "Тем, кто ищет спокойную домашнюю собаку",
+    "Если собака будет подолгу одна"
+   ]
+  },
+  "goods": [
+   [
+    "🥏",
+    "Фрисби",
+    "Любимая игра"
+   ],
+   [
+    "🏁",
+    "Набор для аджилити",
+    "Барьеры и слалом"
+   ],
+   [
+    "🧩",
+    "Игрушка-головоломка",
+    "Нагрузка для ума"
+   ],
+   [
+    "🎯",
+    "Кликер",
+    "Для дрессировки"
+   ],
+   [
+    "🪮",
+    "Фурминатор",
+    "Для линьки"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/border_0.jpg",
+    "Бордер-колли",
+    "Janesalway",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Male_Border_Collie_Standing.jpg"
+   ],
+   [
+    "assets/breeds/border_1.jpg",
+    "Работа с овцами",
+    "Aliénor Wayne",
+    "CC BY 4.0",
+    "https://commons.wikimedia.org/wiki/File:Border_collie_au_travail_sur_moutons.jpg"
+   ],
+   [
+    "assets/breeds/border_2.jpg",
+    "Аджилити на World Dog Show в Познани",
+    "user:Przykuta",
+    "CC BY-SA 2.5",
+    "https://commons.wikimedia.org/wiki/File:Agility_750.jpg"
+   ],
+   [
+    "assets/breeds/border_3.jpg",
+    "На выставке MyDOG",
+    "Svenska Mässan",
+    "CC BY 4.0",
+    "https://commons.wikimedia.org/wiki/File:BORDER_COLLIE,_Simaro_Million_Dollar_Baby_(24290879465)_2.jpg"
+   ],
+   [
+    "assets/breeds/border_4.jpg",
+    "Дискдог: прыжок за диском",
+    "Ron Armstrong",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Border_Collie_discdog_jump.jpg"
+   ],
+   [
+    "assets/breeds/border_5.jpg",
+    "Флайбол",
+    "Przykuta",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Flyball_spodek_2008_2p.jpg"
+   ],
+   [
+    "assets/breeds/border_6.jpg",
+    "Ринг на Вестминстерской выставке",
+    "IsiaT",
+    "CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:Border_Collies_Westminster_Dog_Show.jpg"
+   ],
+   [
+    "assets/breeds/border_7.jpg",
+    "Мама и щенки",
+    "Danielpc2010",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:MotherCollie.jpg"
+   ]
+  ]
+ },
+ "Мальтийская болонка": {
+  "tag": "мальтезе",
+  "about": [
+   "Мальтийская болонка, или мальтезе, — одна из древнейших пород Средиземноморья. Её изображали ещё на древнегреческих вазах. В FCI патронаж над породой у Италии.",
+   "Ласковая, весёлая, живая и очень привязанная к хозяину. Мальтезе любит внимание и играть, ладит с другими животными. С незнакомцами может быть настороженной и звонко лает.",
+   "Прекрасно живёт в квартире. Подшёрстка нет, поэтому почти не линяет, но длинная белая шерсть требует ежедневного расчёсывания. Хрупкая — с маленькими детьми осторожнее.",
+   "Рост кобелей 21–25 см, сук 20–23 см, вес 3–4 кг. Окрас только чисто-белый, допускается бледно-слоновая кость. Шерсть прямая, шелковистая, спадает до земли."
+  ],
+  "traits": {
+   "size": "Миниатюрная",
+   "height": "20–25 см",
+   "weight": "3–4 кг",
+   "minutesPerDay": 30,
+   "energy": 3,
+   "smarts": 3,
+   "beginner": 4,
+   "alone": 2,
+   "flat": 5,
+   "kids": 3,
+   "grooming": 5,
+   "forWhom": [
+    "Жителям квартир",
+    "Тем, кому важно, чтобы собака не линяла",
+    "Пожилым людям"
+   ],
+   "notFor": [
+    "Тем, кто не готов ухаживать за шерстью",
+    "Семьям с малышами",
+    "Если собака будет подолгу одна"
+   ]
+  },
+  "goods": [
+   [
+    "🎀",
+    "Резинки и бантики",
+    "Чтобы чёлка не мешала"
+   ],
+   [
+    "🧴",
+    "Шампунь для белой шерсти",
+    "Без желтизны"
+   ],
+   [
+    "🧻",
+    "Средство от слёзных дорожек",
+    "Чистая мордочка"
+   ],
+   [
+    "🪮",
+    "Расчёска",
+    "Каждый день"
+   ],
+   [
+    "🧥",
+    "Комбинезон",
+    "Мёрзнут"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/maltese_0.jpg",
+    "Мальтезе",
+    "Alfredo Borba",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Maltese_Dog_1.jpg"
+   ],
+   [
+    "assets/breeds/maltese_1.jpg",
+    "Шерсть до земли",
+    "Ellocopocho95",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Oyku-Maltese.jpg"
+   ],
+   [
+    "assets/breeds/maltese_2.jpg",
+    "На Вестминстерской выставке 2007",
+    "whartonds (Flickr)",
+    "CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:Maltese_Show_Dog_Image_001.jpg"
+   ],
+   [
+    "assets/breeds/maltese_3.jpg",
+    "Выставочная стойка",
+    "SheltieBoy",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:1AKC_Maltese_Dog_Show_2011.jpg"
+   ],
+   [
+    "assets/breeds/maltese_4.jpg",
+    "Мальтезе на древнегреческой вазе",
+    "ArchaiOptix",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Associated_with_the_Paidagogos_Group_-_RVAp_21-68_-_girl_playing_with_tortoise_and_dog_-_London_BM_1856-0512-12_-_01.jpg"
+   ],
+   [
+    "assets/breeds/maltese_5.jpg",
+    "Этюд Тициана",
+    "Attributed to Titian",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:Tizian,_italiensk,_f%C3%B6dd_ca_1488_eller_-_Malteserhund_-_NM_4851_-_Nationalmuseum.jpg"
+   ],
+   [
+    "assets/breeds/maltese_6.jpg",
+    "Короткая стрижка — тоже вариант",
+    "Julieta Boschiazzo",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Bich%C3%B3n_Malt%C3%A9s.jpg"
+   ],
+   [
+    "assets/breeds/maltese_7.jpg",
+    "Вдвоём веселее",
+    "SheltieBoy",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:01_AKC_Maltese_Dog_Show_2013.jpg"
+   ]
+  ]
+ },
+ "Кавалер-кинг-чарльз-спаниель": {
+  "tag": "кавалер",
+  "about": [
+   "Кавалер-кинг-чарльз-спаниель — английская порода, названная в честь короля Карла II, который не расставался со своими спаниелями. Современный тип восстановили в 1920-х годах по старинным картинам.",
+   "Нежный, ласковый и жизнерадостный компаньон. Кавалер любит всех: хозяев, детей, гостей, других собак и кошек. Охранник из него никакой. Тяжело переносит одиночество.",
+   "Отлично подходит для квартиры и семьи, любит и прогулки, и диван. Шерсть шелковистая, расчёсывать пару раз в неделю. Важно выбирать щенка у заводчика, проверяющего сердце и неврологию.",
+   "Вес 5,4–8 кг, рост около 30–33 см. Окрасы: бленхейм (белый с каштановым), триколор, чёрно-подпалый и рубиновый. Длинные уши с бахромой — главное украшение."
+  ],
+  "traits": {
+   "size": "Малая",
+   "height": "30–33 см",
+   "weight": "5,4–8 кг",
+   "minutesPerDay": 45,
+   "energy": 3,
+   "smarts": 3,
+   "beginner": 5,
+   "alone": 1,
+   "flat": 5,
+   "kids": 5,
+   "grooming": 3,
+   "forWhom": [
+    "Семьям с детьми",
+    "Новичкам и пожилым людям",
+    "Тем, у кого уже есть кошка или собака"
+   ],
+   "notFor": [
+    "Если собака будет подолгу одна",
+    "Тем, кому нужен охранник",
+    "Если не готовы к ветеринарным проверкам"
+   ]
+  },
+  "goods": [
+   [
+    "🪮",
+    "Щётка для шелковистой шерсти",
+    "Пару раз в неделю"
+   ],
+   [
+    "🧼",
+    "Средство для ушей",
+    "Длинные уши"
+   ],
+   [
+    "🛏",
+    "Лежанка",
+    "Любят уют"
+   ],
+   [
+    "🦮",
+    "Шлейка",
+    "Для прогулок"
+   ],
+   [
+    "🧸",
+    "Мягкие игрушки",
+    "Нежным собакам"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/cavalier_0.jpg",
+    "Кавалер",
+    "Canarian",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Cavalier_King_Charles_Spaniel_Blenheim_1.jpg"
+   ],
+   [
+    "assets/breeds/cavalier_1.jpg",
+    "Какие бывают окрасы?",
+    "tanakawho",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Cavalier_King_Charles_Spaniel_trio.jpg"
+   ],
+   [
+    "assets/breeds/cavalier_2.jpg",
+    "Щенок на Крафтсе",
+    "Pets Adviser",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Cute_puppy_at_Crufts_(8652874338).jpg"
+   ],
+   [
+    "assets/breeds/cavalier_3.jpg",
+    "На выставке в Катовице",
+    "user:Przykuta",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Cavalier_king_charles_spaniel_k90.jpg"
+   ],
+   [
+    "assets/breeds/cavalier_4.jpg",
+    "Аджилити",
+    "M Glasgow",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Cavalier_King_Charles_Spaniel_DSC_4621.jpg"
+   ],
+   [
+    "assets/breeds/cavalier_5.jpg",
+    "Дружит даже с кошкой",
+    "allen watkin",
+    "CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:The_Chase_(2635976055).jpg"
+   ],
+   [
+    "assets/breeds/cavalier_6.jpg",
+    "Спаниель на картине Эдуарда Мане",
+    "Édouard Manet",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_A_King_Charles_Spaniel.jpg"
+   ],
+   [
+    "assets/breeds/cavalier_7.jpg",
+    "Вдвоём на берегу",
+    "David Shankbone",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Cavalier_King_Charles_Spaniels_(2821585840).jpg"
+   ]
+  ]
+ },
+ "Цвергшнауцер": {
+  "tag": "цверг",
+  "about": [
+   "Цвергшнауцер — самый маленький из шнауцеров, выведен в Германии в конце XIX века. Его предки охраняли конюшни и ловили крыс, а сегодня он один из самых популярных компаньонов.",
+   "Умный, бодрый, смелый и наблюдательный. Хороший сторож — всегда предупредит лаем. Ласков с семьёй, любит детей и игры, легко учится, хотя может проявлять характер.",
+   "Хорошо живёт в квартире, но нуждается в активных прогулках и занятиях. Шерсть почти не линяет; жёсткую шерсть триммингуют — выщипывают — несколько раз в год.",
+   "Рост 30–35 см, вес 4,5–7 кг. Четыре окраса: чёрный, перец с солью, чёрный с серебром и белый. Борода и брови — визитная карточка всех шнауцеров."
+  ],
+  "traits": {
+   "size": "Малая",
+   "height": "30–35 см",
+   "weight": "4,5–7 кг",
+   "minutesPerDay": 60,
+   "energy": 4,
+   "smarts": 4,
+   "beginner": 4,
+   "alone": 2,
+   "flat": 4,
+   "kids": 4,
+   "grooming": 4,
+   "forWhom": [
+    "Жителям квартир",
+    "Семьям с детьми",
+    "Тем, кому важно, чтобы собака не линяла"
+   ],
+   "notFor": [
+    "Если раздражает лай",
+    "Тем, кто не готов к триммингу",
+    "Если собака будет подолгу одна"
+   ]
+  },
+  "goods": [
+   [
+    "✂️",
+    "Тримминг",
+    "Несколько раз в год"
+   ],
+   [
+    "🪮",
+    "Расчёска для бороды",
+    "Каждый день"
+   ],
+   [
+    "🧴",
+    "Шампунь для жёсткой шерсти",
+    "Сохраняет структуру"
+   ],
+   [
+    "🎾",
+    "Мячи",
+    "Для активных игр"
+   ],
+   [
+    "🦮",
+    "Шлейка",
+    "Для прогулок"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/zwerg_0.jpg",
+    "Цвергшнауцер",
+    "Canarian",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Miniature_Schnauzer_salt_%26_pepper.jpg"
+   ],
+   [
+    "assets/breeds/zwerg_1.jpg",
+    "World Dog Show 2012 в Зальцбурге",
+    "Alf Altendorf",
+    "CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:World_Dog_Show_2012.jpg"
+   ],
+   [
+    "assets/breeds/zwerg_2.jpg",
+    "На выставке Rose City Classic",
+    "Ron Armstrong",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Miniature_Schnauzer_dogshow_Flickr.jpg"
+   ],
+   [
+    "assets/breeds/zwerg_3.jpg",
+    "Подготовка перед рингом",
+    "Pleple2000",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Sznaucer_miniatura_przygotowania_do_wystawypl.jpg"
+   ],
+   [
+    "assets/breeds/zwerg_4.jpg",
+    "Курсинг: белый цверг на старте",
+    "Pleple2000",
+    "CC BY 3.0",
+    "https://commons.wikimedia.org/wiki/File:%C5%9Awierklaniec_bia%C5%82y_sznaucer_miniatura_12.06.2010_pl.jpg"
+   ],
+   [
+    "assets/breeds/zwerg_5.jpg",
+    "Какие бывают окрасы?",
+    "Kotivalo",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:White_minischnauzer_puppy.jpg"
+   ],
+   [
+    "assets/breeds/zwerg_6.jpg",
+    "Щенок с игрушкой",
+    "Ron Armstrong",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Miniature_Schnauzer_Toy.jpg"
+   ],
+   [
+    "assets/breeds/zwerg_7.jpg",
+    "Готов к путешествию",
+    "Xanthomelanoussprog",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Miniature_Schnauzer_with_suitcase.jpg"
    ]
   ]
  }
