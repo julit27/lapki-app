@@ -2461,5 +2461,1175 @@
     "https://commons.wikimedia.org/wiki/File:Miniature_Schnauzer_with_suitcase.jpg"
    ]
   ]
+ },
+ "Бельгийская овчарка малинуа": {
+  "tag": "малинуа",
+  "about": [
+   "Малинуа — короткошёрстная разновидность бельгийской овчарки, названная по городу Мехелен (по-французски Малин). Сегодня это одна из главных служебных собак мира: работает в полиции, армии и спецподразделениях.",
+   "Бельгийские овчарки — умные, быстрые и неутомимые собаки, преданные хозяину. Очень чуткие, легко учатся и хотят работать с человеком каждый день.",
+   "Им нужны ежедневные занятия: послушание, аджилити, защитная служба, поиск. Без нагрузки становятся нервными и разрушительными. Подходят опытным владельцам, а не новичкам.",
+   "Рост кобелей около 62 см, сук около 58 см. Шерсть короткая, окрас — палевый с чёрным чепраком, чёрная маска на морде и чёрные уши."
+  ],
+  "traits": {
+   "size": "Крупная",
+   "height": "56–66 см",
+   "weight": "20–30 кг",
+   "minutesPerDay": 150,
+   "energy": 5,
+   "smarts": 5,
+   "beginner": 1,
+   "alone": 2,
+   "flat": 2,
+   "kids": 3,
+   "grooming": 2,
+   "forWhom": [
+    "Опытным владельцам",
+    "Тем, кто хочет заниматься дрессировкой и служебным спортом",
+    "Жителям частного дома"
+   ],
+   "notFor": [
+    "Новичкам",
+    "Тем, кто ищет спокойную домашнюю собаку",
+    "Если собака будет подолгу одна"
+   ]
+  },
+  "goods": [
+   [
+    "🎯",
+    "Мотиватор-канат",
+    "Для служебных тренировок"
+   ],
+   [
+    "🦮",
+    "Шлейка для работы",
+    "Поиск и защита"
+   ],
+   [
+    "🦴",
+    "Прочные игрушки",
+    "Для крепких челюстей"
+   ],
+   [
+    "🧩",
+    "Игрушка-головоломка",
+    "Нагрузка для ума"
+   ],
+   [
+    "🛡",
+    "Рукав для дрессировки",
+    "Защитная служба"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/malinois_0.jpg",
+    "Малинуа",
+    "wim harwig",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Belgian_Shepherd_Malinois_grass.jpg"
+   ],
+   [
+    "assets/breeds/malinois_1.jpg",
+    "Победитель группы на выставке MyDOG, Швеция",
+    "Svenska Mässan",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Grupp_1,_BELGISK_VALLHUND,_MALINOIS,_Krokasmedens_Epic_(24014622180).jpg"
+   ],
+   [
+    "assets/breeds/malinois_2.jpg",
+    "Аджилити на World Dog Show в Познани",
+    "user:Przykuta",
+    "CC BY-SA 2.5",
+    "https://commons.wikimedia.org/wiki/File:Agility_088.jpg"
+   ],
+   [
+    "assets/breeds/malinois_3.jpg",
+    "На военной службе",
+    "USAG- Humphreys",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:MalinoisMWDwithHandler.jpg"
+   ],
+   [
+    "assets/breeds/malinois_4.jpg",
+    "Показательная работа полиции",
+    "Usien",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Belgischer_Schaeferhund_Belgian_Shepherd_Malinois.JPG"
+   ],
+   [
+    "assets/breeds/malinois_5.jpg",
+    "Соревнования по послушанию",
+    "This Photo was taken by Timothy A. Gonsalves.  Feel free to use my photos, but p",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Malinois_Obedience_Dog_Show_Ooty_May26_A7CR_10732.jpg"
+   ],
+   [
+    "assets/breeds/malinois_6.jpg",
+    "Аджилити: прыжок",
+    "A. Buser",
+    "CC BY-SA 3.0 ch",
+    "https://commons.wikimedia.org/wiki/File:Agility_-_Sprung_Malinois_1.jpg"
+   ],
+   [
+    "assets/breeds/malinois_7.jpg",
+    "Щенок, 8 недель",
+    "Joshbrandon at English Wikipedia",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:Belgian_Malinois_Puppy.jpg"
+   ]
+  ]
+ },
+ "Бельгийская овчарка тервюрен": {
+  "tag": "тервюрен",
+  "about": [
+   "Тервюрен — длинношёрстная бельгийская овчарка рыжего окраса, названная по деревне Тервюрен под Брюсселем. Порода сложилась в конце XIX века, когда профессор Адольф Рюль разделил бельгийских пастушьих собак по типу шерсти.",
+   "Бельгийские овчарки — умные, быстрые и неутомимые собаки, преданные хозяину. Очень чуткие, легко учатся и хотят работать с человеком каждый день.",
+   "Им нужны ежедневные занятия: послушание, аджилити, защитная служба, поиск. Без нагрузки становятся нервными и разрушительными. Подходят опытным владельцам, а не новичкам.",
+   "Рост кобелей около 62 см, сук около 58 см. Шерсть длинная, с пышным воротником. Окрас палевый или серый с чернением на концах волос и чёрной маской."
+  ],
+  "traits": {
+   "size": "Крупная",
+   "height": "56–66 см",
+   "weight": "20–30 кг",
+   "minutesPerDay": 150,
+   "energy": 5,
+   "smarts": 5,
+   "beginner": 1,
+   "alone": 2,
+   "flat": 2,
+   "kids": 3,
+   "grooming": 4,
+   "forWhom": [
+    "Опытным владельцам",
+    "Тем, кто хочет заниматься дрессировкой и служебным спортом",
+    "Жителям частного дома"
+   ],
+   "notFor": [
+    "Новичкам",
+    "Тем, кто ищет спокойную домашнюю собаку",
+    "Если собака будет подолгу одна"
+   ]
+  },
+  "goods": [
+   [
+    "🪮",
+    "Пуходёрка",
+    "Для длинной шерсти"
+   ],
+   [
+    "🎯",
+    "Мотиватор-канат",
+    "Для тренировок"
+   ],
+   [
+    "🏁",
+    "Набор для аджилити",
+    "Барьеры и слалом"
+   ],
+   [
+    "🧩",
+    "Игрушка-головоломка",
+    "Нагрузка для ума"
+   ],
+   [
+    "🦮",
+    "Шлейка",
+    "Для прогулок"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/tervuren_0.jpg",
+    "Тервюрен",
+    "Canarian",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Belgian_Tervuren.jpg"
+   ],
+   [
+    "assets/breeds/tervuren_1.jpg",
+    "CACIB в Таллине",
+    "Томасина",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Tervuren_in_Tallinn.JPG"
+   ],
+   [
+    "assets/breeds/tervuren_2.jpg",
+    "Baltic Winner в Риге",
+    "Томасина",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Belgian_Shepherd_Tervuren_in_Riga_1.JPG"
+   ],
+   [
+    "assets/breeds/tervuren_3.jpg",
+    "Аджилити: полёт над барьером",
+    "Flickr user SheltieBoy (Ron Armstrong)",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Belgian_Tervuren_agility_Flickr.jpg"
+   ],
+   [
+    "assets/breeds/tervuren_4.jpg",
+    "В горах",
+    "The original uploader was Mwinda at French Wikipedia.",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:Belgian_Tervuren_1600.jpg"
+   ],
+   [
+    "assets/breeds/tervuren_5.jpg",
+    "Чемпион на ринге",
+    "Pets Adviser",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Belgian_Tervuren-7-Ch-Sidekicks_Masters_Di_Villa_Roma_CB_RN_BN_02_(16397932470).jpg"
+   ],
+   [
+    "assets/breeds/tervuren_6.jpg",
+    "Аджилити: горка",
+    "Ron Armstrong",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Belgian_Tervuren_agility_A-frame.jpg"
+   ],
+   [
+    "assets/breeds/tervuren_7.jpg",
+    "Портрет",
+    "gomagoti",
+    "CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:Belgian_shepherd_tervueren_(7982309723).jpg"
+   ]
+  ]
+ },
+ "Бельгийская овчарка грюнендаль": {
+  "tag": "грюнендаль",
+  "about": [
+   "Грюнендаль — длинношёрстная чёрная бельгийская овчарка. Её история началась в местечке Грюнендаль под Брюсселем, где Николя Роз держал первых чёрных длинношёрстных овчарок.",
+   "Бельгийские овчарки — умные, быстрые и неутомимые собаки, преданные хозяину. Очень чуткие, легко учатся и хотят работать с человеком каждый день.",
+   "Им нужны ежедневные занятия: послушание, аджилити, защитная служба, поиск. Без нагрузки становятся нервными и разрушительными. Подходят опытным владельцам, а не новичкам.",
+   "Рост кобелей около 62 см, сук около 58 см. Окрас только сплошной чёрный, допускается небольшое белое пятно на груди. Шерсть длинная и блестящая, с густым воротником."
+  ],
+  "traits": {
+   "size": "Крупная",
+   "height": "56–66 см",
+   "weight": "20–30 кг",
+   "minutesPerDay": 150,
+   "energy": 5,
+   "smarts": 5,
+   "beginner": 1,
+   "alone": 2,
+   "flat": 2,
+   "kids": 3,
+   "grooming": 4,
+   "forWhom": [
+    "Опытным владельцам",
+    "Тем, кто хочет заниматься дрессировкой и служебным спортом",
+    "Жителям частного дома"
+   ],
+   "notFor": [
+    "Новичкам",
+    "Тем, кто ищет спокойную домашнюю собаку",
+    "Если собака будет подолгу одна"
+   ]
+  },
+  "goods": [
+   [
+    "🪮",
+    "Пуходёрка",
+    "Для длинной шерсти"
+   ],
+   [
+    "🧴",
+    "Шампунь для чёрной шерсти",
+    "Для блеска"
+   ],
+   [
+    "🎯",
+    "Мотиватор-канат",
+    "Для тренировок"
+   ],
+   [
+    "🧩",
+    "Игрушка-головоломка",
+    "Нагрузка для ума"
+   ],
+   [
+    "🦮",
+    "Шлейка",
+    "Для прогулок"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/groenendael_0.jpg",
+    "Грюнендаль",
+    "Alexcar911",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Berger-belge-Groenendael-beaut%C3%A9.jpg"
+   ],
+   [
+    "assets/breeds/groenendael_1.jpg",
+    "Победитель группы на выставке MyDOG, Швеция",
+    "Svenska Mässan",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Grupp_1,_BELGISK_VALLHUND-_GROENENDAEL,_NO_UCH_NO_V-14_SE_VCH_Mission_Impossible_Av_Vikholmen_(23664806343).jpg"
+   ],
+   [
+    "assets/breeds/groenendael_2.jpg",
+    "Baltic Winner в Риге",
+    "Томасина",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Groenendael_in_Riga.JPG"
+   ],
+   [
+    "assets/breeds/groenendael_3.jpg",
+    "Чемпион Польши",
+    "Kij",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Belgian_Groenendael_-_MEN.jpg"
+   ],
+   [
+    "assets/breeds/groenendael_4.jpg",
+    "На пляже в Булони",
+    "Tsaag Valren",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Berger_belge_Groenendael.jpg"
+   ],
+   [
+    "assets/breeds/groenendael_5.jpg",
+    "В ринге",
+    "Canarian",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Belgian_Groenendael_1.jpg"
+   ],
+   [
+    "assets/breeds/groenendael_6.jpg",
+    "Зимой",
+    "Acemetrical",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Groenendael.jpg"
+   ],
+   [
+    "assets/breeds/groenendael_7.jpg",
+    "Подросток, 8 месяцев",
+    "Beth Ashton, Kill Devil Hills, NC",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:Belgian_Shepherd_Groenendael_puppy_4months.jpg"
+   ]
+  ]
+ },
+ "Бельгийская овчарка лакенуа": {
+  "tag": "лакенуа",
+  "about": [
+   "Лакенуа — самая редкая разновидность бельгийской овчарки, с жёсткой взъерошенной шерстью. Название связано с замком Лакен, у которого пастухи пасли королевских овец.",
+   "Бельгийские овчарки — умные, быстрые и неутомимые собаки, преданные хозяину. Очень чуткие, легко учатся и хотят работать с человеком каждый день.",
+   "Им нужны ежедневные занятия: послушание, аджилити, защитная служба, поиск. Без нагрузки становятся нервными и разрушительными. Подходят опытным владельцам, а не новичкам.",
+   "Рост кобелей около 62 см, сук около 58 см. Шерсть жёсткая и сухая, длиной около 6 см. Окрас рыжий с небольшим чернением, особенно на морде и хвосте."
+  ],
+  "traits": {
+   "size": "Крупная",
+   "height": "56–66 см",
+   "weight": "20–30 кг",
+   "minutesPerDay": 150,
+   "energy": 5,
+   "smarts": 5,
+   "beginner": 1,
+   "alone": 2,
+   "flat": 2,
+   "kids": 3,
+   "grooming": 2,
+   "forWhom": [
+    "Опытным владельцам",
+    "Тем, кто хочет заниматься дрессировкой и служебным спортом",
+    "Жителям частного дома"
+   ],
+   "notFor": [
+    "Новичкам",
+    "Тем, кто ищет спокойную домашнюю собаку",
+    "Если собака будет подолгу одна"
+   ]
+  },
+  "goods": [
+   [
+    "✂️",
+    "Тримминг",
+    "Для жёсткой шерсти"
+   ],
+   [
+    "🎯",
+    "Мотиватор-канат",
+    "Для тренировок"
+   ],
+   [
+    "🏁",
+    "Набор для аджилити",
+    "Барьеры и слалом"
+   ],
+   [
+    "🧩",
+    "Игрушка-головоломка",
+    "Нагрузка для ума"
+   ],
+   [
+    "🦮",
+    "Шлейка",
+    "Для прогулок"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/laekenois_0.jpg",
+    "Лакенуа",
+    "Vassil",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:Righel_berger_laekenois_120807.jpg"
+   ],
+   [
+    "assets/breeds/laekenois_1.jpg",
+    "Победитель группы на выставке MyDOG, Швеция",
+    "Svenska Mässan",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Grupp1,_BELGISK_VALLHUND_7_LAEKEONIS,_DK_UCH_EUW-15_NO_UCH_SE_V-14_SE_V-15_Roughrags_Dazzling_Delilah_(23923778869).jpg"
+   ],
+   [
+    "assets/breeds/laekenois_2.jpg",
+    "Выставка Koira в Хельсинки",
+    "Томасина",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Lakenios_Koira_2013.JPG"
+   ],
+   [
+    "assets/breeds/laekenois_3.jpg",
+    "В ринге",
+    "Canarian",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Laekenois_Shepherd.JPG"
+   ],
+   [
+    "assets/breeds/laekenois_4.jpg",
+    "Жёсткая «растрёпанная» шерсть — визитка лакенуа",
+    "Wikimedia Commons",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Belgian_Laekenois_600.jpg"
+   ],
+   [
+    "assets/breeds/laekenois_5.jpg",
+    "Профиль",
+    "Canarian",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Head_of_the_Laekenois_Shepherd.JPG"
+   ],
+   [
+    "assets/breeds/laekenois_6.jpg",
+    "С родственницей на прогулке",
+    "Steffen Heinz",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Verwandte.jpg"
+   ],
+   [
+    "assets/breeds/laekenois_7.jpg",
+    "Все четыре бельгийские овчарки: грюнендаль, тервюрен, малинуа, лакенуа",
+    "Various, see description. Compiled by User:Adventurous36",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:04_-_Belgian_shepherd_dog_varieties_-_Groenendael,Tervuren,_Malinois,_Laekenois.jpg"
+   ]
+  ]
+ },
+ "Миниатюрная американская овчарка": {
+  "tag": "мини_аусси",
+  "about": [
+   "Миниатюрная американская овчарка, или мини-аусси, выведена в США с конца 1960-х годов из небольших австралийских овчарок. В FCI это отдельная порода со своим стандартом № 367.",
+   "Характер как у большого аусси: умная, быстрая, работоспособная и очень преданная собака. Легко учится, любит задания и хочет всегда быть рядом с человеком.",
+   "Компактнее аусси, поэтому проще живёт в квартире, но нагрузки ей нужно не меньше: долгие прогулки, аджилити, фрисби, послушание. Шерсть линяет сезонно.",
+   "Рост кобелей 35,5–45,5 см, сук 33–43 см. Окрасы как у аусси: голубой мрамор, чёрный, красный мрамор и красный, с белыми отметинами и подпалом или без."
+  ],
+  "traits": {
+   "size": "Малая",
+   "height": "33–46 см",
+   "weight": "9–14 кг",
+   "minutesPerDay": 90,
+   "energy": 5,
+   "smarts": 5,
+   "beginner": 3,
+   "alone": 2,
+   "flat": 4,
+   "kids": 4,
+   "grooming": 3,
+   "forWhom": [
+    "Активным людям, которым нужен компактный пёс",
+    "Тем, кто хочет заниматься спортом: аджилити, фрисби",
+    "Семьям со школьниками"
+   ],
+   "notFor": [
+    "Тем, кто готов гулять 15–20 минут в день",
+    "Если собака будет подолгу одна",
+    "Если не хочется вычёсывать шерсть"
+   ]
+  },
+  "goods": [
+   [
+    "🥏",
+    "Фрисби",
+    "Любимая игра"
+   ],
+   [
+    "🏁",
+    "Набор для аджилити",
+    "Барьеры и слалом"
+   ],
+   [
+    "🧩",
+    "Игрушка-головоломка",
+    "Нагрузка для ума"
+   ],
+   [
+    "🪮",
+    "Фурминатор",
+    "Для линьки"
+   ],
+   [
+    "🦮",
+    "Шлейка",
+    "Для бега"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/miniaussie_0.jpg",
+    "Мини-аусси",
+    "Lextergrace",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Blue_Merle_Miniature_American_Shepherd_in_Grass.jpg"
+   ],
+   [
+    "assets/breeds/miniaussie_1.jpg",
+    "Фрисби — любимая игра",
+    "Mullinspw",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:Blue_Merle_Miniature_American_Shepherd_with_Frisbee.jpg"
+   ],
+   [
+    "assets/breeds/miniaussie_2.jpg",
+    "Голубой мрамор",
+    "Canarian",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Miniature_American_Shepherd_blue_merle_2.jpg"
+   ],
+   [
+    "assets/breeds/miniaussie_3.jpg",
+    "Чёрный триколор",
+    "Canarian",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:MiniatureAmericanTri.jpg"
+   ],
+   [
+    "assets/breeds/miniaussie_4.jpg",
+    "Собака-помощник: предупреждает о мигрени",
+    "Lextergrace",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Miniature_American_Shepherd_Migraine_Alert_Medical_Alert_Service_Dog_03.jpg"
+   ],
+   [
+    "assets/breeds/miniaussie_5.jpg",
+    "Чёрный с подпалом",
+    "Canarian",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Miniatureamericanshepherd-black%26tan2.jpg"
+   ],
+   [
+    "assets/breeds/miniaussie_6.jpg",
+    "Дома",
+    "Jillian Schoenfeld",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:ButtersMiniAussieTriColor.JPG"
+   ],
+   [
+    "assets/breeds/miniaussie_7.jpg",
+    "Щенок на первой прогулке",
+    "Anarchierevolution",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:A_picture_of_a_puppy_american_shepherd_dog.jpg"
+   ]
+  ]
+ },
+ "Английский кокер-спаниель": {
+  "tag": "англ_кокер",
+  "about": [
+   "Английский кокер-спаниель — британская охотничья порода. Название пошло от вальдшнепа (woodcock), на которого охотились с этими спаниелями: они выпугивали птицу из кустов и приносили подстреленную.",
+   "Весёлый, ласковый и жизнерадостный пёс — хвост у кокера почти никогда не останавливается. Любит семью и детей, легко учится, но может быть упрямым.",
+   "Нужны активные прогулки, игры и поиск — кокер остаётся охотником. Длинные уши и шелковистая шерсть требуют ухода: расчёсывание, стрижка, чистка ушей.",
+   "Рост кобелей 39–41 см, сук 38–39 см, вес 13–14,5 кг. Окрасов много: однотонные (чёрный, рыжий, золотистый, шоколадный), пегие, крапчатые и трёхцветные."
+  ],
+  "traits": {
+   "size": "Малая",
+   "height": "38–41 см",
+   "weight": "13–14,5 кг",
+   "minutesPerDay": 90,
+   "energy": 4,
+   "smarts": 4,
+   "beginner": 4,
+   "alone": 2,
+   "flat": 4,
+   "kids": 5,
+   "grooming": 4,
+   "forWhom": [
+    "Семьям с детьми",
+    "Тем, кто любит загородные прогулки",
+    "Новичкам, готовым к воспитанию"
+   ],
+   "notFor": [
+    "Тем, кто не готов ухаживать за ушами и шерстью",
+    "Если собака будет подолгу одна",
+    "Тем, кто гуляет мало"
+   ]
+  },
+  "goods": [
+   [
+    "🧼",
+    "Средство для ушей",
+    "Длинные уши"
+   ],
+   [
+    "✂️",
+    "Груминг",
+    "Стрижка раз в 1–2 месяца"
+   ],
+   [
+    "🥣",
+    "Миска для длинноухих",
+    "Уши не в миске"
+   ],
+   [
+    "🎾",
+    "Апорт",
+    "Любят приносить"
+   ],
+   [
+    "🦮",
+    "Шлейка",
+    "Для прогулок"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/ecocker_0.jpg",
+    "Английский кокер",
+    "Pleple2000",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Cocker_spaniel_angielski_zlotyy.jpg"
+   ],
+   [
+    "assets/breeds/ecocker_1.jpg",
+    "Голубой чалый на CACIB в Таллине",
+    "Томасина",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:English_Cocker_Spaniel_in_Tallinn.JPG"
+   ],
+   [
+    "assets/breeds/ecocker_2.jpg",
+    "Трое — три окраса",
+    "Angus Farquhar",
+    "CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:Three_Cocker_Spaniels.jpg"
+   ],
+   [
+    "assets/breeds/ecocker_3.jpg",
+    "На выставке AKC в США",
+    "SheltieBoy",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:AKC_English_Cocker_Spaniel_Dog_Show_2013.jpg"
+   ],
+   [
+    "assets/breeds/ecocker_4.jpg",
+    "Вода — родная стихия",
+    "Vaneska88",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:English_cocker_spaniel_in_water.jpg"
+   ],
+   [
+    "assets/breeds/ecocker_5.jpg",
+    "Аджилити",
+    "Кандие",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:Englishcockerspanielrosie.jpg"
+   ],
+   [
+    "assets/breeds/ecocker_6.jpg",
+    "В поле, как и положено охотнику",
+    "Deerpeter",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:English_Cocker_Spaniel_shaking_itself_dry.jpg"
+   ],
+   [
+    "assets/breeds/ecocker_7.jpg",
+    "Щенок",
+    "Carlulu",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:English_Cocker_Spaniel_100_4228.JPG"
+   ]
+  ]
+ },
+ "Американский кокер-спаниель": {
+  "tag": "амер_кокер",
+  "about": [
+   "Американский кокер-спаниель выведен в США из английских кокеров. В 1940-х годах американцев и англичан окончательно разделили на две породы.",
+   "Добрый, весёлый и общительный компаньон. Любит людей, детей и игры, хорошо учится. Тянется к хозяину и тяжело переносит долгое одиночество.",
+   "Хорошо живёт в квартире, но нужны ежедневные прогулки. Главная забота — роскошная длинная шерсть: её нужно часто расчёсывать и регулярно стричь. Уши требуют постоянного ухода.",
+   "Рост кобелей около 38 см, сук около 35,5 см, вес около 11–13 кг. Окрасы: чёрный, любой однотонный кроме чёрного (палевый, шоколадный), пегий, с подпалом."
+  ],
+  "traits": {
+   "size": "Малая",
+   "height": "34–39 см",
+   "weight": "11–13 кг",
+   "minutesPerDay": 60,
+   "energy": 3,
+   "smarts": 4,
+   "beginner": 4,
+   "alone": 2,
+   "flat": 5,
+   "kids": 5,
+   "grooming": 5,
+   "forWhom": [
+    "Семьям с детьми",
+    "Жителям квартир",
+    "Тем, кто любит ухаживать за шерстью"
+   ],
+   "notFor": [
+    "Тем, кто не готов к груминг-салону",
+    "Если собака будет подолгу одна",
+    "Тем, кто хочет бегать с собакой"
+   ]
+  },
+  "goods": [
+   [
+    "✂️",
+    "Груминг",
+    "Шерсть растёт быстро"
+   ],
+   [
+    "🧼",
+    "Средство для ушей",
+    "Длинные уши"
+   ],
+   [
+    "🪮",
+    "Расчёска",
+    "Против колтунов"
+   ],
+   [
+    "🥣",
+    "Миска для длинноухих",
+    "Уши не в миске"
+   ],
+   [
+    "🧴",
+    "Шампунь для длинной шерсти",
+    "Для блеска"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/acocker_0.jpg",
+    "Американский кокер",
+    "Mike Baird",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:American_Cocker_Spaniel_buff_portrait.jpg"
+   ],
+   [
+    "assets/breeds/acocker_1.jpg",
+    "Лучший в группе на MyDOG, Швеция: чемпион трёх стран",
+    "Svenska Mässan",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:BIR_Grupp_8-_AMERIKANSK_COCKER_SPANIEL,_Azel_Always_Bet_On_The_Black_(24163759142).jpg"
+   ],
+   [
+    "assets/breeds/acocker_2.jpg",
+    "Груминг перед рингом на Westminster",
+    "Andrea Arden",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:American_Cocker_Spaniel_Buff_Color.jpg"
+   ],
+   [
+    "assets/breeds/acocker_3.jpg",
+    "Партиколор — гранд-чемпион США",
+    "Pets Adviser",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Parti-Color_Cocker_Spaniel-16-GCH-Gems_Hot_Little_Liar_CGC_02_(16583592611).jpg"
+   ],
+   [
+    "assets/breeds/acocker_4.jpg",
+    "Аджилити",
+    "Ron Armstrong",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:American_Cocker_Spaniel_agility.jpg"
+   ],
+   [
+    "assets/breeds/acocker_5.jpg",
+    "Кокер-спаниель семьи Никсонов на пляже, 1958",
+    "Richard Nixon Library &amp; Birthplace (1990 - 7/11/2007)",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:Vice_President_Richard_M._Nixon_and_Family_with_Their_Dog_Checkers_on_the_Beach_at_Mantoloking,_New_Jersey_-_DPLA_-_8c597c2823870ec4c5e88fb609c1b9f1_(page_1).jpg"
+   ],
+   [
+    "assets/breeds/acocker_6.jpg",
+    "Почтовые марки Беларуси, 2017",
+    "Post of Belarus",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:Stamp_of_Belarus_-_2017_-_Colnect_776176_-_%D0%90merican_Cocker_Spaniel_Canis_lupus_familiaris.jpeg"
+   ],
+   [
+    "assets/breeds/acocker_7.jpg",
+    "Щенок",
+    "Wikimedia Commons",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:AMERICAN_COCKER_SPANIEL_PUPPY_7_WEEKS.jpg"
+   ]
+  ]
+ },
+ "Вест-хайленд-уайт-терьер": {
+  "tag": "вести",
+  "about": [
+   "Вест-хайленд-уайт-терьер — шотландский терьер из Западного Хайленда. По легенде, полковник Малкольм из Полталлоха вывел белых терьеров, чтобы на охоте их не путали с лисой.",
+   "Смелый, весёлый, самоуверенный и очень дружелюбный терьер. Любит играть, копать и исследовать. Ладит с детьми, но может гоняться за кошками и мелкими зверьками.",
+   "Хорошо живёт в квартире, нужны активные прогулки и игры. Белая жёсткая шерсть почти не линяет, её триммингуют. Кожа бывает чувствительной.",
+   "Рост около 28 см, вес 7–10 кг. Окрас только белый. Шерсть двойная: жёсткая остевая и мягкий подшёрсток. Голова круглая, как хризантема."
+  ],
+  "traits": {
+   "size": "Малая",
+   "height": "около 28 см",
+   "weight": "7–10 кг",
+   "minutesPerDay": 60,
+   "energy": 4,
+   "smarts": 3,
+   "beginner": 4,
+   "alone": 3,
+   "flat": 5,
+   "kids": 4,
+   "grooming": 4,
+   "forWhom": [
+    "Жителям квартир",
+    "Семьям с детьми",
+    "Тем, кому нужна весёлая некрупная собака"
+   ],
+   "notFor": [
+    "Если дома грызуны и птицы",
+    "Тем, кто не готов к триммингу",
+    "Если раздражает лай"
+   ]
+  },
+  "goods": [
+   [
+    "✂️",
+    "Тримминг",
+    "Для жёсткой шерсти"
+   ],
+   [
+    "🧴",
+    "Шампунь для белой шерсти",
+    "Без желтизны"
+   ],
+   [
+    "🎾",
+    "Мячи",
+    "Для активных игр"
+   ],
+   [
+    "🦴",
+    "Прочные игрушки",
+    "Терьеры всё грызут"
+   ],
+   [
+    "🦮",
+    "Шлейка",
+    "Для прогулок"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/westie_0.jpg",
+    "Вест-хайленд-уайт-терьер",
+    "Christopher Walker",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:West_Highland_White_Terrier_Krakow.jpg"
+   ],
+   [
+    "assets/breeds/westie_1.jpg",
+    "Победитель группы на MyDOG, Швеция",
+    "Svenska Mässan",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Grupp_3,_WEST_HIGHLAND_WHITE_TERRIER,_Divine_And_Smash_Devil_In_Disguise_(24310212335).jpg"
+   ],
+   [
+    "assets/breeds/westie_2.jpg",
+    "Лучшая группа заводчика на CACIB в Таллине",
+    "Томасина",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:West_Highland_White_Terrier_Breeder_Group.JPG"
+   ],
+   [
+    "assets/breeds/westie_3.jpg",
+    "Испытания норных терьеров",
+    "SheltieBoy",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:A_West_Highland_White_Terrier_Earthdog_Trial.jpg"
+   ],
+   [
+    "assets/breeds/westie_4.jpg",
+    "На пляже",
+    "Randy Son Of Robert",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:West_Highland_White_Terrier_Yoshi.jpg"
+   ],
+   [
+    "assets/breeds/westie_5.jpg",
+    "Портрет кисти Фрэнсис Фэрман",
+    "Frances C. Fairman (1836-1923)",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:West_Highland_Terrier_by_Frances_C._Fairman.jpg"
+   ],
+   [
+    "assets/breeds/westie_6.jpg",
+    "«Щенок» Джеффа Кунса у музея Гуггенхайма в Бильбао",
+    "flydime",
+    "CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:Flowerbed,_Guggenheim_Museum_,_Spain,_Bilbao.jpg"
+   ],
+   [
+    "assets/breeds/westie_7.jpg",
+    "Щенок, 3 месяца",
+    "Andenika",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:West_highland_white_terrier_3_months_old.jpg"
+   ]
+  ]
+ },
+ "Далматин": {
+  "tag": "далматин",
+  "about": [
+   "Далматин — порода, закреплённая в FCI за Хорватией и названная по исторической области Далмация. В Англии далматины веками бежали рядом с каретами и охраняли лошадей, а в США стали талисманами пожарных.",
+   "Энергичный, весёлый, выносливый и очень общительный пёс. Обожает семью, хорошо ладит с детьми, учится легко, но без воспитания бывает своевольным.",
+   "Далматину нужно много движения — бег, велосипед, долгие прогулки. Короткая шерсть линяет круглый год. Порода склонна к глухоте и мочекаменной болезни — выбирайте проверенного заводчика.",
+   "Рост кобелей 56–62 см, сук 54–60 см. Окрас белый с чёрными или коричневыми пятнами. Щенки рождаются белыми, пятна появляются через пару недель."
+  ],
+  "traits": {
+   "size": "Крупная",
+   "height": "54–62 см",
+   "weight": "24–32 кг",
+   "minutesPerDay": 120,
+   "energy": 5,
+   "smarts": 4,
+   "beginner": 3,
+   "alone": 2,
+   "flat": 3,
+   "kids": 4,
+   "grooming": 2,
+   "forWhom": [
+    "Активным людям: бег, велосипед, походы",
+    "Семьям с детьми постарше",
+    "Тем, кто готов заниматься с собакой каждый день"
+   ],
+   "notFor": [
+    "Тем, кто гуляет мало",
+    "Если не хочется убирать шерсть",
+    "Если собака будет подолгу одна"
+   ]
+  },
+  "goods": [
+   [
+    "🚲",
+    "Велоспрингер",
+    "Бег у велосипеда"
+   ],
+   [
+    "🦮",
+    "Шлейка для бега",
+    "Каникросс"
+   ],
+   [
+    "🪮",
+    "Резиновая щётка",
+    "Шерсть линяет круглый год"
+   ],
+   [
+    "🎾",
+    "Мячи",
+    "Для активных игр"
+   ],
+   [
+    "💧",
+    "Поилка для прогулок",
+    "Далматинам нужно много пить"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/dalmatian_0.jpg",
+    "Далматин в Хорватии — на родине породы",
+    "No machine-readable author provided. Neoneo13 assumed (based on copyright claims",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:Dalmatian_in_Croatia.JPG"
+   ],
+   [
+    "assets/breeds/dalmatian_1.jpg",
+    "Лучший в группе на MyDOG, Швеция",
+    "Svenska Mässan",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:BIR_Grupp-_6_DALMATINER,_Mellanm%C3%B6llan_Honey_Pie_(24234227655).jpg"
+   ],
+   [
+    "assets/breeds/dalmatian_2.jpg",
+    "Победители выставки в Нидерландах, архив Anefo",
+    "Daan Noske / Anefo",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:Winner_Hondententoonstelling,_diverse_winnaars,_Bestanddeelnr_906-3909.jpg"
+   ],
+   [
+    "assets/breeds/dalmatian_3.jpg",
+    "Аджилити",
+    "Samuel Cockman",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Dogdalmatian_jumping.jpg"
+   ],
+   [
+    "assets/breeds/dalmatian_4.jpg",
+    "С палкой — бегом!",
+    "Lucasbosch",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Dalmatian_fetching_a_stick.jpg"
+   ],
+   [
+    "assets/breeds/dalmatian_5.jpg",
+    "В горах",
+    "Klaus Krumböck",
+    "CC BY 3.0",
+    "https://commons.wikimedia.org/wiki/File:Bella_Take_Off_(205555799).jpeg"
+   ],
+   [
+    "assets/breeds/dalmatian_6.jpg",
+    "Щенку проверяют слух — у далматинов это обязательно",
+    "Peter Reiting",
+    "CC BY-SA 3.0 de",
+    "https://commons.wikimedia.org/wiki/File:Audiometrie.JPG"
+   ],
+   [
+    "assets/breeds/dalmatian_7.jpg",
+    "Далматин со щенками, картина Питера ван дер Хюлста",
+    "Pieter van der Hulst (IV)",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:Pieter_van_der_Hulst_-_Dalmatian_dog_with_puppies_0030NMK.jpg"
+   ]
+  ]
+ },
+ "Стаффордширский бультерьер": {
+  "tag": "стаффбуль",
+  "about": [
+   "Стаффордширский бультерьер — британская порода из Стаффордшира. Её предков использовали в жестоких забавах XIX века, но после запрета боёв порода стала семейной и в 1935 году была признана Кеннел-клубом.",
+   "Очень привязан к людям и славится любовью к детям — в Англии его называют «собакой-нянькой». Смелый, весёлый и упорный. С другими собаками может быть задиристым.",
+   "Нужны ежедневные прогулки и игры, а с детства — социализация и воспитание. Короткая шерсть почти не требует ухода. Сильный пёс для своего размера.",
+   "Рост 35,5–40,5 см, вес кобелей 13–17 кг, сук 11–15,4 кг. Окрасы: рыжий, палевый, белый, чёрный, голубой, тигровый — однотонные или с белым."
+  ],
+  "traits": {
+   "size": "Малая",
+   "height": "35,5–40,5 см",
+   "weight": "11–17 кг",
+   "minutesPerDay": 90,
+   "energy": 4,
+   "smarts": 3,
+   "beginner": 3,
+   "alone": 2,
+   "flat": 4,
+   "kids": 5,
+   "grooming": 1,
+   "forWhom": [
+    "Семьям с детьми",
+    "Активным людям",
+    "Тем, кто готов к воспитанию и социализации"
+   ],
+   "notFor": [
+    "Если дома уже есть собака того же пола",
+    "Тем, кто не может удержать сильную собаку",
+    "Если собака будет подолгу одна"
+   ]
+  },
+  "goods": [
+   [
+    "🦴",
+    "Прочные игрушки",
+    "Для крепких челюстей"
+   ],
+   [
+    "🎯",
+    "Канат-тягалка",
+    "Любимая игра"
+   ],
+   [
+    "🦮",
+    "Прочная шлейка",
+    "Сильная собака"
+   ],
+   [
+    "🧥",
+    "Попона",
+    "Короткая шерсть"
+   ],
+   [
+    "🛏",
+    "Лежанка",
+    "Любят уют"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/staffbull_0.jpg",
+    "Стаффбуль",
+    "Gemma Longman",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Staffordshire_Bull_Terrier_brindle_portrait.jpg"
+   ],
+   [
+    "assets/breeds/staffbull_1.jpg",
+    "На выставке Westminster в Нью-Йорке",
+    "Dave",
+    "CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:Staffordshire_Bull_Terrier_Westminster_Dog_Show.jpg"
+   ],
+   [
+    "assets/breeds/staffbull_2.jpg",
+    "Международная выставка в Катовице",
+    "Lilly M",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Staffordshire_Bull_Terrier_MWPR_Katowice_2008_001.JPG"
+   ],
+   [
+    "assets/breeds/staffbull_3.jpg",
+    "Тигровый окрас",
+    "Lilly M",
+    "CC BY-SA 2.5",
+    "https://commons.wikimedia.org/wiki/File:Staf_LM.jpg"
+   ],
+   [
+    "assets/breeds/staffbull_4.jpg",
+    "«Собака-нянька» — так стаффбулей зовут в Англии",
+    "Joachim Bowin",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Nannydog.jpg"
+   ],
+   [
+    "assets/breeds/staffbull_5.jpg",
+    "После пробежки",
+    "Serial Number 54129",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:Two_dogs,_staffordshire_bull_terriers.jpg"
+   ],
+   [
+    "assets/breeds/staffbull_6.jpg",
+    "Центр наследия породы в Уэнсбери, Стаффордшир",
+    "Elliott Brown",
+    "CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:Staffordshire_Bull_Terrier_Heritage_Centre_%26_Wednesbury_Museum_and_Art_Gallery_-_Albert_Street,_Wednesbury_(24694738638).jpg"
+   ],
+   [
+    "assets/breeds/staffbull_7.jpg",
+    "Щенки",
+    "Cralton",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:More_GOOD_puppies_of_the_breed.jpg"
+   ]
+  ]
  }
 }
