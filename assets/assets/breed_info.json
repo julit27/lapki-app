@@ -5966,5 +5966,707 @@
     "https://commons.wikimedia.org/wiki/File:Rottweiler_puppies_at_3_weeks_old.jpg"
    ]
   ]
+ },
+ "Среднеазиатская овчарка": {
+  "tag": "алабай",
+  "about": [
+   "Среднеазиатская овчарка, или алабай, — одна из древнейших пород. Тысячелетиями охраняла отары и стоянки кочевников в Средней Азии. Стандарт FCI № 335 ведёт Россия.",
+   "Спокойный, независимый и уверенный в себе охранник. Своих людей и «свою» территорию защищает решительно, к чужим недоверчив. Решения привык принимать сам.",
+   "Лучше всего живёт в частном доме с большим участком. Нужны долгие прогулки, раннее воспитание и уверенный хозяин. Шерсть густая, весной и осенью сильно линяет.",
+   "Рост кобелей от 70 см и вес от 50 кг, сук — от 65 см и от 40 кг. Окрасы любые, кроме генетического голубого и коричневого в любом сочетании и чёрного с подпалом."
+  ],
+  "traits": {
+   "size": "Гигантская",
+   "height": "от 65 см",
+   "weight": "от 40 кг",
+   "minutesPerDay": 60,
+   "energy": 2,
+   "smarts": 3,
+   "beginner": 1,
+   "alone": 4,
+   "flat": 1,
+   "kids": 3,
+   "grooming": 2,
+   "forWhom": [
+    "Опытным владельцам",
+    "Тем, кто живёт в частном доме",
+    "Тем, кому нужен охранник территории"
+   ],
+   "notFor": [
+    "Новичкам",
+    "Жителям квартир",
+    "Тем, кто не готов к серьёзному воспитанию"
+   ]
+  },
+  "goods": [
+   [
+    "🏠",
+    "Вольер или будка",
+    "Для частного дома"
+   ],
+   [
+    "🪮",
+    "Пуходёрка",
+    "Сильная линька"
+   ],
+   [
+    "🦮",
+    "Прочный поводок",
+    "Очень сильная собака"
+   ],
+   [
+    "🦴",
+    "Хондропротекторы",
+    "Суставы гиганта"
+   ],
+   [
+    "🥣",
+    "Миска на подставке",
+    "Для крупных пород"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/alabai_0.jpg",
+    "Алабай",
+    "Halalosirambankiskecskek",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:2.CAO_in_Hungary.jpg"
+   ],
+   [
+    "assets/breeds/alabai_1.jpg",
+    "Щенки охраняют коз — работа предков",
+    "Afru",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Central_Asian_Shepherd_and_goat.jpg"
+   ],
+   [
+    "assets/breeds/alabai_2.jpg",
+    "Снег им нипочём",
+    "kara-yulduz.com",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Central_Asian_Shepherd_Dog_-_kennel_Kara_Yulduz.jpg"
+   ],
+   [
+    "assets/breeds/alabai_3.jpg",
+    "Белый с чёрным",
+    "Canarian",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Central_Asian_Shepherd_white_%26_black_1.jpg"
+   ],
+   [
+    "assets/breeds/alabai_4.jpg",
+    "Палево-белый в движении",
+    "Canarian",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Central_Asian_Shepherd_in_run.jpg"
+   ],
+   [
+    "assets/breeds/alabai_5.jpg",
+    "Портрет",
+    "Pleple2000",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Owczarek_srodkowoazjatycki_glowa_rybnik-kamien_pl.jpg"
+   ],
+   [
+    "assets/breeds/alabai_6.jpg",
+    "Большой и ласковый",
+    "Reba Spike",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Central_Asian_Shepherd_(45040757164).jpg"
+   ],
+   [
+    "assets/breeds/alabai_7.jpg",
+    "Щенки",
+    "Petarelite3219",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Stenici.jpg"
+   ]
+  ]
+ },
+ "Кавказская овчарка": {
+  "tag": "кавказ",
+  "about": [
+   "Кавказская овчарка — древняя порода пастушьих собак Кавказа: веками охраняла отары и жильё от волков и чужаков. Стандарт FCI № 328 ведёт Россия.",
+   "Смелый, решительный и недоверчивый к чужим охранник. С семьёй привязчив и ласков, но остаётся независимым. Нужен уверенный, спокойный и опытный хозяин.",
+   "Место кавказца — частный дом с большим участком. Нужны прогулки, ранняя социализация и последовательное воспитание. Густая шерсть с подшёрстком сильно линяет, её надо вычёсывать.",
+   "Рост кобелей от 68 см (желательно 72–75) и вес от 50 кг, сук — от 64 см (желательно 67–70) и от 45 кг. Шерсть короткая, промежуточная или длинная. Окрасы: однотонные, пегие, пятнистые, кроме чёрного с подпалом и голубого."
+  ],
+  "traits": {
+   "size": "Гигантская",
+   "height": "от 64 см",
+   "weight": "от 45 кг",
+   "minutesPerDay": 60,
+   "energy": 2,
+   "smarts": 3,
+   "beginner": 1,
+   "alone": 4,
+   "flat": 1,
+   "kids": 3,
+   "grooming": 3,
+   "forWhom": [
+    "Опытным владельцам",
+    "Тем, кто живёт в частном доме",
+    "Тем, кому нужен надёжный сторож"
+   ],
+   "notFor": [
+    "Новичкам",
+    "Жителям квартир",
+    "Семьям с маленькими детьми без опыта с крупными собаками"
+   ]
+  },
+  "goods": [
+   [
+    "🪮",
+    "Пуходёрка и фурминатор",
+    "Густая шерсть"
+   ],
+   [
+    "🏠",
+    "Вольер или будка",
+    "Для частного дома"
+   ],
+   [
+    "🦮",
+    "Прочный поводок",
+    "Очень сильная собака"
+   ],
+   [
+    "🦴",
+    "Хондропротекторы",
+    "Суставы гиганта"
+   ],
+   [
+    "🥣",
+    "Миска на подставке",
+    "Для крупных пород"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/caucasian_0.jpg",
+    "Кавказская овчарка",
+    "Pleple2000",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Owczarek_kaukaski_65.jpg"
+   ],
+   [
+    "assets/breeds/caucasian_1.jpg",
+    "На World Dog Show в Познани",
+    "Pleple2000",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Kaukaz_g%C5%82owa_6565.jpg"
+   ],
+   [
+    "assets/breeds/caucasian_2.jpg",
+    "Пастушья собака на Крестовом перевале в Грузии",
+    "Giftzwerg 88",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Kaukasischer_H%C3%BCtehund.jpg"
+   ],
+   [
+    "assets/breeds/caucasian_3.jpg",
+    "Охраняет коз и кур на ферме",
+    "Gsicard",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Caucasian_Ovcharka_Nayan_Ruski_Izvor.jpg"
+   ],
+   [
+    "assets/breeds/caucasian_4.jpg",
+    "Отдых",
+    "Reba Spike",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Caucasian_Mountain_Dog_(46759737714).jpg"
+   ],
+   [
+    "assets/breeds/caucasian_5.jpg",
+    "Пассажир",
+    "Reba Spike",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Dog_In_Car_Stock_(32932657847).jpg"
+   ],
+   [
+    "assets/breeds/caucasian_6.jpg",
+    "Густая шуба",
+    "commons: Lilly M",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Miezynarodowa_wystawa_psow_rasowych_katowice_2012_9.jpg"
+   ],
+   [
+    "assets/breeds/caucasian_7.jpg",
+    "Щенок",
+    "Marek Komorowski",
+    "CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:Caucasian_Shepherd_Dog_puppy.jpg"
+   ]
+  ]
+ },
+ "Акита": {
+  "tag": "акита",
+  "about": [
+   "Акита — японская порода из префектуры Акита. В Японии считается национальным достоянием. Самая известная акита — Хатико, который почти десять лет ждал умершего хозяина на станции Сибуя. Стандарт FCI № 255.",
+   "Спокойная, достойная, очень преданная своей семье собака. С чужими сдержанна, с другими собаками может быть нетерпима. Самостоятельна и упряма — дрессировка требует терпения.",
+   "Нужны ежедневные прогулки и уверенный хозяин. Хорошо переносит холод. Густая шерсть с подшёрстком дважды в год обильно линяет.",
+   "Рост кобелей 67 см, сук 61 см (±3 см). Окрасы: рыжий, сезам (рыжий с чёрными кончиками), тигровый и белый; у цветных — светлые отметины «урадзиро» на морде, груди и лапах."
+  ],
+  "traits": {
+   "size": "Крупная",
+   "height": "58–70 см",
+   "weight": "30–45 кг",
+   "minutesPerDay": 60,
+   "energy": 3,
+   "smarts": 4,
+   "beginner": 2,
+   "alone": 3,
+   "flat": 3,
+   "kids": 3,
+   "grooming": 3,
+   "forWhom": [
+    "Опытным владельцам",
+    "Тем, кто ценит спокойную и преданную собаку",
+    "Жителям частных домов"
+   ],
+   "notFor": [
+    "Новичкам",
+    "Если дома есть другие собаки",
+    "Тем, кто не готов к сильной линьке"
+   ]
+  },
+  "goods": [
+   [
+    "🪮",
+    "Пуходёрка",
+    "Сильная линька"
+   ],
+   [
+    "🦮",
+    "Прочный поводок",
+    "Сильная собака"
+   ],
+   [
+    "🧩",
+    "Головоломка",
+    "Нагрузка для ума"
+   ],
+   [
+    "🛏",
+    "Лежанка",
+    "Для крупных пород"
+   ],
+   [
+    "🥩",
+    "Корм для крупных пород",
+    "Для суставов"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/akita_0.jpg",
+    "Акита",
+    "B@rt",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Akita_inu.jpeg"
+   ],
+   [
+    "assets/breeds/akita_1.jpg",
+    "Парад акит в Одате — на родине породы, Япония",
+    "掬茶",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Akita_Inu_Brindle.jpg"
+   ],
+   [
+    "assets/breeds/akita_2.jpg",
+    "Рыжий окрас",
+    "Canarian",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Japanese_Akita_red_2.jpg"
+   ],
+   [
+    "assets/breeds/akita_3.jpg",
+    "Тигровый окрас",
+    "Canarian",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Japanese_Akita_red_brindle_3.jpg"
+   ],
+   [
+    "assets/breeds/akita_4.jpg",
+    "Лучший щенок группы",
+    "Canarian",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Akita-red1.jpg"
+   ],
+   [
+    "assets/breeds/akita_5.jpg",
+    "На морском берегу",
+    "Azurfrog",
+    "CC BY 4.0",
+    "https://commons.wikimedia.org/wiki/File:Akita_Inu_(male).jpg"
+   ],
+   [
+    "assets/breeds/akita_6.jpg",
+    "Весенний бег",
+    "Xaonn",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Akita_inu_roux.jpg"
+   ],
+   [
+    "assets/breeds/akita_7.jpg",
+    "Белая мама и щенок",
+    "Leonardo Bighetti",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Yuki_and_Branca_-_Japanese_Akita.jpg"
+   ]
+  ]
+ },
+ "Сиба": {
+  "tag": "сиба",
+  "about": [
+   "Сиба, или сиба-ину, — самая маленькая из старых японских пород. Её предки веками охотились в горах Японии на птицу и мелкого зверя. Стандарт FCI № 257.",
+   "Независимая, умная, чистоплотная, с характером кошки. Преданна семье, но на руки идёт по своему желанию. Знаменита «криком сибы», когда ей что-то не нравится.",
+   "Хорошо живёт в квартире, но нужны прогулки и игры. С поводка лучше не отпускать: охотничий инстинкт сильнее команды. Шерсть густая, дважды в год сильно линяет.",
+   "Рост кобелей 39,5 см, сук 36,5 см (±1,5 см), вес около 8–10 кг. Окрасы: рыжий, чёрный с подпалом, сезам, чёрный сезам, рыжий сезам, со светлыми отметинами «урадзиро»."
+  ],
+  "traits": {
+   "size": "Малая",
+   "height": "35–41 см",
+   "weight": "8–10 кг",
+   "minutesPerDay": 60,
+   "energy": 4,
+   "smarts": 4,
+   "beginner": 2,
+   "alone": 3,
+   "flat": 4,
+   "kids": 3,
+   "grooming": 3,
+   "forWhom": [
+    "Тем, кто ценит независимый характер",
+    "Жителям квартир",
+    "Людям с опытом дрессировки"
+   ],
+   "notFor": [
+    "Тем, кто хочет послушную собаку «по команде»",
+    "Тем, кто не готов к линьке",
+    "Семьям с мелкими питомцами"
+   ]
+  },
+  "goods": [
+   [
+    "🪮",
+    "Пуходёрка",
+    "Сильная линька"
+   ],
+   [
+    "🦮",
+    "Шлейка и рулетка",
+    "С поводка не отпускать"
+   ],
+   [
+    "🧩",
+    "Головоломка",
+    "Умная и хитрая"
+   ],
+   [
+    "🦷",
+    "Лакомства для зубов",
+    "Любят грызть"
+   ],
+   [
+    "🛏",
+    "Лежанка",
+    "Для отдыха"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/shiba_0.jpg",
+    "Сиба",
+    "Roberto Vasarri",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:Shiba_inu_taiki.jpg"
+   ],
+   [
+    "assets/breeds/shiba_1.jpg",
+    "Ринг на World Dog Show в Амстердаме",
+    "Ymnes",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:World_Dog_Show,_Amsterdam,_2018_-_07.JPG"
+   ],
+   [
+    "assets/breeds/shiba_2.jpg",
+    "Сиба в Японии",
+    "Alf Melin",
+    "CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:2011-04-02_a_Shiba_Inu_in_Japan.jpg"
+   ],
+   [
+    "assets/breeds/shiba_3.jpg",
+    "Какие бывают окрасы?",
+    "whity",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:2020-09-22_a_Shiba_Inu_barking.jpg"
+   ],
+   [
+    "assets/breeds/shiba_4.jpg",
+    "Аджилити",
+    "Taro the Shiba Inu",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Taro_the_Shiba_Inu_jumps_through_the_gate.jpg"
+   ],
+   [
+    "assets/breeds/shiba_5.jpg",
+    "Снег — любимая погода",
+    "Sciencia58",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Shiba_Inu_im_Schnee_1.jpg"
+   ],
+   [
+    "assets/breeds/shiba_6.jpg",
+    "С палкой",
+    "Taro the Shiba Inu",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Taro_the_Shiba_Inu_chomping_a_stick.jpg"
+   ],
+   [
+    "assets/breeds/shiba_7.jpg",
+    "Новорождённые щенки",
+    "yofukashi",
+    "CC BY 3.0",
+    "https://commons.wikimedia.org/wiki/File:Puppies_of_a_midget_Shiba_3_-_panoramio.jpg"
+   ]
+  ]
+ },
+ "Бишон фризе": {
+  "tag": "бишон",
+  "about": [
+   "Бишон фризе — порода франко-бельгийского происхождения, потомок средиземноморских болонок. В XVI веке бишоны жили при королевских дворах Франции, а позже выступали в цирке. Стандарт FCI № 215.",
+   "Весёлый, ласковый и общительный пёс. Любит людей, детей и других животных, хорошо учится, почти не бывает агрессивным. Плохо переносит одиночество.",
+   "Отлично живёт в квартире, гуляет немного. Шерсть почти не линяет, но её нужно часто расчёсывать и регулярно стричь, иначе появятся колтуны.",
+   "Рост не больше 30 см (оптимально 25–29 см), вес около 5 кг. Окрас только белый. Шерсть мягкая, вьющаяся, длиной 7–10 см."
+  ],
+  "traits": {
+   "size": "Миниатюрная",
+   "height": "до 30 см",
+   "weight": "около 5 кг",
+   "minutesPerDay": 45,
+   "energy": 3,
+   "smarts": 4,
+   "beginner": 5,
+   "alone": 2,
+   "flat": 5,
+   "kids": 5,
+   "grooming": 5,
+   "forWhom": [
+    "Новичкам",
+    "Семьям с детьми",
+    "Жителям квартир"
+   ],
+   "notFor": [
+    "Тем, кто не готов к груминг-салону",
+    "Если собака будет подолгу одна",
+    "Тем, кому нужен охранник"
+   ]
+  },
+  "goods": [
+   [
+    "✂️",
+    "Груминг",
+    "Стрижка раз в месяц"
+   ],
+   [
+    "🪮",
+    "Пуходёрка и расчёска",
+    "Против колтунов"
+   ],
+   [
+    "🧴",
+    "Шампунь для белой шерсти",
+    "Белоснежный окрас"
+   ],
+   [
+    "🧥",
+    "Комбинезон",
+    "От грязи"
+   ],
+   [
+    "🧸",
+    "Игрушки",
+    "Любит играть"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/bichon_0.jpg",
+    "Бишон фризе",
+    "Heike Andres",
+    "CC BY-SA 3.0 de",
+    "https://commons.wikimedia.org/wiki/File:Bichon_Fris%C3%A9_-_studdogbichon.jpg"
+   ],
+   [
+    "assets/breeds/bichon_1.jpg",
+    "Перед рингом на Вестминстерской выставке 2014",
+    "Pets Adviser",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:2014_Westminster_Kennel_Club_Dog_Show_(12451564903).jpg"
+   ],
+   [
+    "assets/breeds/bichon_2.jpg",
+    "Аджилити: тоннель",
+    "Chris Woodrich",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Border_City_Barkers_performing_at_the_Harrow_Fair,_Harrow,_Ontario,_2025-08-31_14.jpg"
+   ],
+   [
+    "assets/breeds/bichon_3.jpg",
+    "Прогулка в Центральном парке Нью-Йорка",
+    "RogerWilson",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Bichon_frise_central_park.jpg"
+   ],
+   [
+    "assets/breeds/bichon_4.jpg",
+    "Игры на лугу",
+    "Fiketa",
+    "CC BY 3.0",
+    "https://commons.wikimedia.org/wiki/File:Bishon_(67041777).jpeg"
+   ],
+   [
+    "assets/breeds/bichon_5.jpg",
+    "Гойя, «Герцогиня Альба», 1795: белая собачка у её ног",
+    "Francisco Goya",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:Goya_Alba1.jpg"
+   ],
+   [
+    "assets/breeds/bichon_6.jpg",
+    "Леонтина Леме, «Бишон на зелёной подушке»",
+    "Léontine Lemée",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:L%C3%A9ontine_Lem%C3%A9e_-_Bichon_sur_un_coussin_vert_(1887).jpg"
+   ],
+   [
+    "assets/breeds/bichon_7.jpg",
+    "Новорождённые щенки",
+    "Pilgrim6",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:Bichon_Fris%C3%A9_puppies.jpg"
+   ]
+  ]
+ },
+ "Пекинес": {
+  "tag": "пекинес",
+  "about": [
+   "Пекинес — древняя собака китайских императоров. Простым людям держать её запрещалось. В Европу пекинесы попали в 1860 году, когда британцы вывезли их из Летнего дворца в Пекине. Стандарт FCI № 207.",
+   "Независимый, гордый и смелый пёс с королевскими манерами. Предан хозяину, к чужим сдержан. Не любит, когда его тискают, и может настоять на своём.",
+   "Отлично живёт в квартире и гуляет немного. Плохо переносит жару из-за короткой морды. Длинную густую шерсть надо расчёсывать несколько раз в неделю, а складку на морде и глаза — протирать.",
+   "Вес кобелей до 5 кг, сук до 5,4 кг. Корпус низкий и тяжёлый, морда короткая, грива как у льва. Окрасы любые, кроме альбиноса и печёночного."
+  ],
+  "traits": {
+   "size": "Миниатюрная",
+   "height": "15–23 см",
+   "weight": "до 5,4 кг",
+   "minutesPerDay": 20,
+   "energy": 1,
+   "smarts": 3,
+   "beginner": 4,
+   "alone": 4,
+   "flat": 5,
+   "kids": 2,
+   "grooming": 4,
+   "forWhom": [
+    "Спокойным людям",
+    "Пожилым",
+    "Жителям квартир"
+   ],
+   "notFor": [
+    "Семьям с маленькими детьми",
+    "Тем, кто хочет бегать с собакой",
+    "Жителям жарких мест без кондиционера"
+   ]
+  },
+  "goods": [
+   [
+    "🪮",
+    "Расчёска для длинной шерсти",
+    "Густая грива"
+   ],
+   [
+    "🧻",
+    "Лосьон для глаз и складок",
+    "Ежедневный уход"
+   ],
+   [
+    "❄️",
+    "Охлаждающий коврик",
+    "Жару не переносит"
+   ],
+   [
+    "🦮",
+    "Шлейка",
+    "Не давит на горло"
+   ],
+   [
+    "🛏",
+    "Лежанка",
+    "Любит комфорт"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/pekingese_0.jpg",
+    "Пекинес",
+    "SheltieBoy",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:1AKC_Pekingese_Dog_Show_2011.jpg"
+   ],
+   [
+    "assets/breeds/pekingese_1.jpg",
+    "Победитель Европы 2015",
+    "Svenska Mässan",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Grupp_9,_PEKINGESE,_DK_UCH_DK_V-15_EUW-15_NO_UCH_NO_V-15_SE_UCH_El%E2%80%99Mambee%E2%80%99s_Cold_Play_(24284066326).jpg"
+   ],
+   [
+    "assets/breeds/pekingese_2.jpg",
+    "Вестминстерская выставка 2014",
+    "Pets Adviser",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:2014_Westminster_Kennel_Club_Dog_Show_(12451394415).jpg"
+   ],
+   [
+    "assets/breeds/pekingese_3.jpg",
+    "Победитель международной выставки в Амстердаме 1965 года — в призовом кубке",
+    "Ron Kroon / Anefo",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:Winnaar_van_1965,_de_pekinees_Sebastiaan_of_Sedgenon_van_mevrouw_Y._de_Noble,_li,_Bestanddeelnr_918-3865.jpg"
+   ],
+   [
+    "assets/breeds/pekingese_4.jpg",
+    "Призёры выставки Клуба пекинесов Америки, начало XX века",
+    "Times Photo Service",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:Pekingese_trio.jpg"
+   ],
+   [
+    "assets/breeds/pekingese_5.jpg",
+    "Японская живопись, музей Метрополитен",
+    "anonymous",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:MET_38_106_14_115898.jpg"
+   ],
+   [
+    "assets/breeds/pekingese_6.jpg",
+    "На пляже",
+    "Galawebdesign",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Remka_Pekingese_GalawebDesign.jpg"
+   ],
+   [
+    "assets/breeds/pekingese_7.jpg",
+    "Щенки, 4 месяца",
+    "Joliot",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:%C5%A0t%C4%9B%C5%88ata_pekin%C3%A9ze.JPG"
+   ]
+  ]
  }
 }
