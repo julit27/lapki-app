@@ -5381,5 +5381,590 @@
     "https://commons.wikimedia.org/wiki/File:Long_Haired_German_Shepherd_at_Bombay_Presidency_Kennel_Club_Dog_Show_in_Mumbai.jpg"
    ]
   ]
+ },
+ "Миниатюрный бультерьер": {
+  "tag": "минибуль",
+  "about": [
+   "Миниатюрный бультерьер — уменьшенная копия бультерьера из Англии. Мелких бультерьеров разводили с XIX века, а в FCI они признаны отдельной породой со стандартом № 359.",
+   "Весёлый, озорной и очень контактный пёс с характером большого бультерьера: смелый, упрямый, любит играть и быть в центре внимания. Обожает свою семью.",
+   "Хорошо живёт в квартире, но нужны активные прогулки и игры — иначе найдёт себе занятие сам. Нужны воспитание с щенка и социализация с другими собаками. Шерсть короткая, ухода почти не требует.",
+   "Рост не больше 35,5 см, вес стандарт не ограничивает — собака должна быть пропорциональной. Голова яйцевидная, в профиль «римская». Окрасы: белый (допускаются пятна на голове) и цветные — тигровый, рыжий, палевый, триколор."
+  ],
+  "traits": {
+   "size": "Малая",
+   "height": "до 35,5 см",
+   "weight": "10–15 кг",
+   "minutesPerDay": 60,
+   "energy": 4,
+   "smarts": 3,
+   "beginner": 3,
+   "alone": 2,
+   "flat": 5,
+   "kids": 4,
+   "grooming": 1,
+   "forWhom": [
+    "Активным людям с чувством юмора",
+    "Жителям квартир",
+    "Семьям со школьниками"
+   ],
+   "notFor": [
+    "Тем, кто не готов воспитывать упрямую собаку",
+    "Если собака будет подолгу одна",
+    "Если дома есть другие некастрированные кобели"
+   ]
+  },
+  "goods": [
+   [
+    "🧸",
+    "Прочные игрушки",
+    "Разгрызают обычные"
+   ],
+   [
+    "🧥",
+    "Комбинезон",
+    "Шерсть короткая"
+   ],
+   [
+    "🦮",
+    "Шлейка",
+    "Тянет на поводке"
+   ],
+   [
+    "🧴",
+    "Крем от солнца",
+    "Белым — от ожогов"
+   ],
+   [
+    "🧩",
+    "Головоломка",
+    "Нагрузка для ума"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/minibull_0.jpg",
+    "Минибуль",
+    "Darmaninjl",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Helina-bull-terrier-miniature.jpg"
+   ],
+   [
+    "assets/breeds/minibull_1.jpg",
+    "Гранд-чемпион США на Вестминстерской выставке 2015",
+    "Pets Adviser",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Miniature_Bull_Terrier_-_GCH_Cambria%27s_Kid_N_Play_4_(16603499875).jpg"
+   ],
+   [
+    "assets/breeds/minibull_2.jpg",
+    "Тигровый с белым",
+    "Canarian",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Minibulli-brindlevalkoinen1.jpg"
+   ],
+   [
+    "assets/breeds/minibull_3.jpg",
+    "Рыже-белый",
+    "Canarian",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Minibulli-punavalkoinen.jpg"
+   ],
+   [
+    "assets/breeds/minibull_4.jpg",
+    "Белый",
+    "Томасина",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Minibull_Moletai_May_2014.jpg"
+   ],
+   [
+    "assets/breeds/minibull_5.jpg",
+    "Чемпион",
+    "Wikimedia Commons",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Champion_Miniature_Bull_Terrier1.jpg"
+   ],
+   [
+    "assets/breeds/minibull_6.jpg",
+    "Подросток, 6 месяцев",
+    "Molenaar",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Mini_Bull_Terrier.jpg"
+   ],
+   [
+    "assets/breeds/minibull_7.jpg",
+    "Щенок, 9 недель",
+    "Ckmolenaar",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Mini_Bull_Terrier_pup_Bully_Boy.jpg"
+   ]
+  ]
+ },
+ "Американский стаффордширский терьер": {
+  "tag": "амстафф",
+  "about": [
+   "Американский стаффордширский терьер, или амстафф, выведен в США из английских терьеров бульдожьего типа. В 1936 году его признал Американский клуб собаководства, в FCI у породы стандарт № 286.",
+   "Уверенный, смелый и очень преданный пёс. С семьёй ласковый и игривый, детей любит, но к чужим собакам может быть нетерпим. Хозяину нужны спокойная твёрдость и последовательность.",
+   "Сильная и энергичная собака: нужны долгие прогулки, игры, спорт — например, вейтпуллинг, аджилити, бег. Обязательны послушание с щенка и социализация. Шерсть короткая, ухода почти не требует.",
+   "Рост кобелей 46–48 см, сук 43–46 см, вес около 25–30 кг. Окрас любой: однотонный, пятнистый, тигровый. Нежелательны полностью белый и печёночный."
+  ],
+  "traits": {
+   "size": "Средняя",
+   "height": "43–48 см",
+   "weight": "25–30 кг",
+   "minutesPerDay": 90,
+   "energy": 4,
+   "smarts": 4,
+   "beginner": 2,
+   "alone": 2,
+   "flat": 3,
+   "kids": 4,
+   "grooming": 1,
+   "forWhom": [
+    "Опытным владельцам",
+    "Активным людям, которые любят спорт",
+    "Семьям, готовым заниматься воспитанием"
+   ],
+   "notFor": [
+    "Новичкам без кинолога",
+    "Если дома будут другие собаки того же пола",
+    "Тем, кто мало гуляет"
+   ]
+  },
+  "goods": [
+   [
+    "🦮",
+    "Шлейка для тяги",
+    "Сильная собака"
+   ],
+   [
+    "🧸",
+    "Прочные игрушки",
+    "Мощные челюсти"
+   ],
+   [
+    "🏋️",
+    "Снаряжение для вейтпуллинга",
+    "Спорт для силачей"
+   ],
+   [
+    "🧥",
+    "Попона",
+    "Зимой мёрзнет"
+   ],
+   [
+    "🥩",
+    "Корм для активных",
+    "Много мышц"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/amstaff_0.jpg",
+    "Амстафф",
+    "Germiona S",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:AmstaffGermiona174.jpg"
+   ],
+   [
+    "assets/breeds/amstaff_1.jpg",
+    "Перед рингом на Вестминстерской выставке",
+    "Arturo Pardavila III",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Staffordshire_Terrier_at_Westminster_Dog_Show_(25080708155).jpg"
+   ],
+   [
+    "assets/breeds/amstaff_2.jpg",
+    "Тигровый с белым",
+    "Canarian",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:AmStaff-brindlewhite2.jpg"
+   ],
+   [
+    "assets/breeds/amstaff_3.jpg",
+    "Голубой окрас",
+    "[User:Conny48592]",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:American_Staffordshire_Terrier(Cleo).JPG"
+   ],
+   [
+    "assets/breeds/amstaff_4.jpg",
+    "Палка — лучший трофей",
+    "Oldwald4tler",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:American_Staffordshire_Terrier_(Sammy).JPG"
+   ],
+   [
+    "assets/breeds/amstaff_5.jpg",
+    "В движении",
+    "Tvoykaratel",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BC%D0%B5%D1%80%D0%B8%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%D1%81%D1%82%D0%B0%D1%84%D1%84%D0%BE%D1%80%D0%B4%D1%88%D0%B8%D1%80%D1%81%D0%BA%D0%B8%D0%B9%D1%82%D0%B5%D1%80%D1%8C%D0%B5%D1%80.jpg"
+   ],
+   [
+    "assets/breeds/amstaff_6.jpg",
+    "Портрет",
+    "Joselodos",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:American_Staffordshire_terrier_portrait.jpg"
+   ],
+   [
+    "assets/breeds/amstaff_7.jpg",
+    "Голубые щенки",
+    "Aesir amstaffs",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Blue_american_staffordshire_terrier_pups_aesir_amstaffs.jpg"
+   ]
+  ]
+ },
+ "Кане-корсо": {
+  "tag": "корсо",
+  "about": [
+   "Кане-корсо — итальянский молосс, потомок древних римских боевых собак. Веками охранял фермы и скот на юге Италии и почти исчез к середине XX века. Восстановлен энтузиастами в 1970–80-х, стандарт FCI № 343.",
+   "Уравновешенный, умный и очень преданный охранник. С семьёй спокоен и ласков, к чужим насторожен. Нужен уверенный хозяин, иначе корсо начнёт принимать решения сам.",
+   "Нужны ежедневные прогулки, работа и раннее воспитание. Лучше всего живёт в доме с участком, но и в квартире справится при достаточной нагрузке. Шерсть короткая, ухода почти не требует.",
+   "Рост кобелей 64–68 см и вес 45–50 кг, сук — 60–64 см и 40–45 кг. Окрасы: чёрный, серый (свинцовый, аспидный), палевый, рыжий, тигровый."
+  ],
+  "traits": {
+   "size": "Крупная",
+   "height": "60–68 см",
+   "weight": "40–50 кг",
+   "minutesPerDay": 90,
+   "energy": 3,
+   "smarts": 4,
+   "beginner": 2,
+   "alone": 3,
+   "flat": 2,
+   "kids": 3,
+   "grooming": 1,
+   "forWhom": [
+    "Опытным владельцам",
+    "Тем, кто живёт в частном доме",
+    "Тем, кому нужен охранник"
+   ],
+   "notFor": [
+    "Новичкам",
+    "Тем, кто не готов к раннему воспитанию",
+    "Жителям маленьких квартир"
+   ]
+  },
+  "goods": [
+   [
+    "🦮",
+    "Шлейка и прочный поводок",
+    "Сильная собака"
+   ],
+   [
+    "🛏",
+    "Ортопедическая лежанка",
+    "Для суставов"
+   ],
+   [
+    "🥣",
+    "Миска на подставке",
+    "Для крупных пород"
+   ],
+   [
+    "🦴",
+    "Хондропротекторы",
+    "Суставы и связки"
+   ],
+   [
+    "🧸",
+    "Прочные игрушки",
+    "Мощные челюсти"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/corso_0.jpg",
+    "Кане-корсо из Италии",
+    "Topmoretta",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Anita_Cane_Corso_Italiano_allevato_in_Italia.jpg"
+   ],
+   [
+    "assets/breeds/corso_1.jpg",
+    "Пара на World Dog Show в Познани",
+    "Pleple2000",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Cane_corso_para_2345y.jpg"
+   ],
+   [
+    "assets/breeds/corso_2.jpg",
+    "Чёрный",
+    "Canarian",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Italian_Corso_Dog_black_male_3.jpg"
+   ],
+   [
+    "assets/breeds/corso_3.jpg",
+    "Серый",
+    "Canarian",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Italian_Corso_Dog_grey_male_1.jpg"
+   ],
+   [
+    "assets/breeds/corso_4.jpg",
+    "Голубой тигровый",
+    "Faceshank",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Blue_Brindle_Cane_Corso.jpg"
+   ],
+   [
+    "assets/breeds/corso_5.jpg",
+    "Палевый: голова молосса",
+    "Pleple2000",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Cane_corso_g%C5%82owa_profil_493o.jpg"
+   ],
+   [
+    "assets/breeds/corso_6.jpg",
+    "В движении",
+    "Wojciech Pędzich",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Cane_corso,_2021.jpg"
+   ],
+   [
+    "assets/breeds/corso_7.jpg",
+    "Щенок",
+    "Tjitjak70",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Canecorso_puppy_Boris.jpg"
+   ]
+  ]
+ },
+ "Доберман": {
+  "tag": "доберман",
+  "about": [
+   "Доберман выведен в Германии, в городе Апольда, в конце XIX века. Порода названа по имени Фридриха Луиса Добермана — сборщика налогов, которому нужна была надёжная охрана. Стандарт FCI № 143.",
+   "Умный, смелый, очень чуткий и преданный пёс. Быстро учится, тонко чувствует хозяина и семью. Служил в полиции и армии, а дома — ласковый компаньон.",
+   "Нужны много движения и умственная работа: бег, послушание, спорт. Плохо переносит одиночество и холод. Шерсть короткая, ухода почти не требует.",
+   "Рост кобелей 68–72 см и вес 40–45 кг, сук — 63–68 см и 32–35 кг. Окрасы: чёрный или коричневый с ржаво-рыжим подпалом."
+  ],
+  "traits": {
+   "size": "Крупная",
+   "height": "63–72 см",
+   "weight": "32–45 кг",
+   "minutesPerDay": 120,
+   "energy": 5,
+   "smarts": 5,
+   "beginner": 2,
+   "alone": 2,
+   "flat": 3,
+   "kids": 4,
+   "grooming": 1,
+   "forWhom": [
+    "Активным людям",
+    "Тем, кто хочет заниматься дрессировкой и спортом",
+    "Семьям, где собаку не оставляют надолго"
+   ],
+   "notFor": [
+    "Тем, кто мало бывает дома",
+    "Тем, кто гуляет мало",
+    "Новичкам без кинолога"
+   ]
+  },
+  "goods": [
+   [
+    "🧥",
+    "Попона",
+    "Зимой мёрзнет"
+   ],
+   [
+    "🦮",
+    "Шлейка для бега",
+    "Для пробежек"
+   ],
+   [
+    "🧩",
+    "Головоломка",
+    "Нагрузка для ума"
+   ],
+   [
+    "🛏",
+    "Мягкая лежанка",
+    "Нет подшёрстка"
+   ],
+   [
+    "🎾",
+    "Апорт",
+    "Любит работать"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/dobermann_0.jpg",
+    "Доберман",
+    "No machine-readable author provided. Stonda~commonswiki assumed (based on copyri",
+    "CC BY 2.5",
+    "https://commons.wikimedia.org/wiki/File:Dobermann_standing.jpg"
+   ],
+   [
+    "assets/breeds/dobermann_1.jpg",
+    "В ринге на World Dog Show в Амстердаме",
+    "Ymnes",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:World_Dog_Show,_Amsterdam,_2018_-_15.JPG"
+   ],
+   [
+    "assets/breeds/dobermann_2.jpg",
+    "Гранд-чемпион США",
+    "Pets Adviser",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Doberman_Pinscher-21-GCH-Monarch%27s_Empire_Maker_02_(16558925326).jpg"
+   ],
+   [
+    "assets/breeds/dobermann_3.jpg",
+    "Морская пехота США: доберманы на войне, 1940-е",
+    "USMC Archives",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Private_Alexander_Boccardo_and_Doberman,_ca._1943_(5856654682).jpg"
+   ],
+   [
+    "assets/breeds/dobermann_4.jpg",
+    "Доберман-пинчер 1915 года",
+    "not specified (except those with signature on image)",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:Dobermann_Pinscher_from_1915.JPG"
+   ],
+   [
+    "assets/breeds/dobermann_5.jpg",
+    "Защитная служба в спорте IPO",
+    "Interessen Gemeinschaft Dobermann e.V",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Stellen_und_verbellen.jpg"
+   ],
+   [
+    "assets/breeds/dobermann_6.jpg",
+    "Аджилити: прыжок",
+    "Andrea Arden",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Dog_Agility_Training_03.jpg"
+   ],
+   [
+    "assets/breeds/dobermann_7.jpg",
+    "Щенки, 6 недель",
+    "No machine-readable author provided. Zeno666 assumed (based on copyright claims)",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Dobermannwurf.jpg"
+   ]
+  ]
+ },
+ "Ротвейлер": {
+  "tag": "ротвейлер",
+  "about": [
+   "Ротвейлер — немецкая порода из города Ротвайль. Местные мясники гоняли с этими собаками скот и охраняли выручку. В XX веке ротвейлер стал полицейской и служебной собакой. Стандарт FCI № 147.",
+   "Спокойный, уверенный, надёжный охранник. С семьёй добродушен и ласков, к чужим насторожен. Очень сильный, поэтому воспитание и послушание нужны с щенка.",
+   "Нужны ежедневные прогулки и работа: послушание, следовая работа, спорт. Склонен к полноте — важны движение и правильный корм. Шерсть короткая, линяет сезонно.",
+   "Рост кобелей 61–68 см и вес около 50 кг, сук — 56–63 см и около 42 кг. Окрас только чёрный с чётким красно-коричневым подпалом."
+  ],
+  "traits": {
+   "size": "Крупная",
+   "height": "56–68 см",
+   "weight": "42–50 кг",
+   "minutesPerDay": 90,
+   "energy": 3,
+   "smarts": 4,
+   "beginner": 2,
+   "alone": 3,
+   "flat": 3,
+   "kids": 4,
+   "grooming": 2,
+   "forWhom": [
+    "Опытным владельцам",
+    "Тем, кто живёт в частном доме",
+    "Тем, кому нужен охранник и друг семьи"
+   ],
+   "notFor": [
+    "Новичкам",
+    "Тем, кто не готов к раннему воспитанию",
+    "Тем, кто мало гуляет"
+   ]
+  },
+  "goods": [
+   [
+    "🦮",
+    "Шлейка и прочный поводок",
+    "Сильная собака"
+   ],
+   [
+    "🛏",
+    "Ортопедическая лежанка",
+    "Для суставов"
+   ],
+   [
+    "🦴",
+    "Хондропротекторы",
+    "Суставы и связки"
+   ],
+   [
+    "🧸",
+    "Прочные игрушки",
+    "Мощные челюсти"
+   ],
+   [
+    "🥩",
+    "Корм для крупных пород",
+    "Без лишних калорий"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/rottweiler_0.jpg",
+    "Ротвейлер",
+    "This Pilgrim's Progress",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:03_Snow_Bunny_Talitha_Rottweiler.jpg"
+   ],
+   [
+    "assets/breeds/rottweiler_1.jpg",
+    "Гранд-чемпион США",
+    "Pets Adviser",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Rottweiler_-_GCH_Gamegards_I%27Ll_Have_Another_V_Braeside_01_(15984509603).jpg"
+   ],
+   [
+    "assets/breeds/rottweiler_2.jpg",
+    "Портрет",
+    "Wikimedia Commons",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Rottweiler_kopf_2.jpg"
+   ],
+   [
+    "assets/breeds/rottweiler_3.jpg",
+    "Полный вперёд!",
+    "Mundi",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Rottweiler_and_other_dog,_running.jpg"
+   ],
+   [
+    "assets/breeds/rottweiler_4.jpg",
+    "Играет с аусси",
+    "Kreuzbube64",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Rottweiler-H%C3%BCndin_Ziva_mit_Australian_Shephard-R%C3%BCde_Pepper_(DSC6612)_3.jpg"
+   ],
+   [
+    "assets/breeds/rottweiler_5.jpg",
+    "Бежит к хозяину",
+    "Mikael Bergman",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:04_Akilles_Running.jpg"
+   ],
+   [
+    "assets/breeds/rottweiler_6.jpg",
+    "Отдых в тени",
+    "mar_qs",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:Rottweiler_-52773841920.jpg"
+   ],
+   [
+    "assets/breeds/rottweiler_7.jpg",
+    "Щенки, 3 недели",
+    "Malcolmdenham",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:Rottweiler_puppies_at_3_weeks_old.jpg"
+   ]
+  ]
  }
 }
