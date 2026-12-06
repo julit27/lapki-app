@@ -1,0 +1,1295 @@
+{
+ "Австралийская овчарка": {
+  "tag": "аусси",
+  "about": [
+   "Австралийская овчарка, или аусси, — пастушья собака, которая, несмотря на название, сложилась в США: на западных ранчо её держали для работы с овцами и скотом.",
+   "Это умная, быстрая и очень работоспособная собака. Она легко учится, любит задания и хочет быть рядом с человеком. Без нагрузки скучает и сама придумывает себе занятия — не всегда удобные хозяину.",
+   "Аусси подойдёт активному владельцу, который готов каждый день гулять, тренироваться и заниматься: аджилити, послушанием, фрисби, пастьбой. С детьми в семье обычно ладит, к чужим бывает сдержанной.",
+   "По стандарту рост кобелей 51–58 см, сук — 46–53 см. Окрасы: голубой мрамор, чёрный, красный мрамор и красный, с белыми отметинами и подпалом или без них. Шерсть средней длины с подшёрстком, линяет сезонно — её нужно регулярно вычёсывать."
+  ],
+  "traits": {
+   "size": "Средняя",
+   "height": "46–58 см",
+   "weight": "16–32 кг",
+   "minutesPerDay": 120,
+   "energy": 5,
+   "smarts": 5,
+   "beginner": 2,
+   "alone": 2,
+   "flat": 3,
+   "kids": 4,
+   "grooming": 4,
+   "forWhom": [
+    "Активным людям, которые много гуляют, бегают, ходят в походы",
+    "Тем, кто хочет заниматься спортом с собакой: аджилити, послушание, фрисби, пастьба",
+    "Семьям с детьми школьного возраста"
+   ],
+   "notFor": [
+    "Тем, кто готов гулять 15–20 минут в день",
+    "Если собака будет подолгу одна дома",
+    "Если не хочется вычёсывать шерсть в линьку"
+   ]
+  },
+  "photos": [
+   [
+    "assets/breeds/aussie_0.jpg",
+    "Знакомьтесь: аусси",
+    "Canarian",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Australian_Shepherd_blue_merle.jpg"
+   ],
+   [
+    "assets/breeds/aussie_1.jpg",
+    "Какие бывают окрасы?",
+    "Томасина",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Aussy_Moletai_May_2014.jpg"
+   ],
+   [
+    "assets/breeds/aussie_7.jpg",
+    "Вдвоём веселее",
+    "dregsplod",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Australian_Shepherds_001.jpg"
+   ],
+   [
+    "assets/breeds/aussie_4.jpg",
+    "Аджилити",
+    "Ron Armstrong",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Australian_Shepherd_blue_merle_agility.jpg"
+   ],
+   [
+    "assets/breeds/aussie_5.jpg",
+    "Самая умная собака на свете",
+    "Martin Voss",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Australian_Shepherd_Blue_Merle.jpg"
+   ],
+   [
+    "assets/breeds/aussie_2.jpg",
+    "Щенок-подросток: 11 месяцев",
+    "Lothar Krautmann",
+    "CC BY 3.0",
+    "https://commons.wikimedia.org/wiki/File:Black_Trie_H%C3%BCndin_mit_11_Monaten.jpg"
+   ],
+   [
+    "assets/breeds/aussie_3.jpg",
+    "На выставке",
+    "Fido Factor",
+    "CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:Australian_Shepherd_at_Dog_Show_(4320396049).jpg"
+   ],
+   [
+    "assets/breeds/aussie_6.jpg",
+    "Пастьба уток на выставке в Катовице",
+    "Przykuta",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Zaganianie_kaczek_1p.jpg"
+   ]
+  ],
+  "goods": [
+   [
+    "🪮",
+    "Фурминатор",
+    "Для сезонной линьки"
+   ],
+   [
+    "🦮",
+    "Шлейка для бега",
+    "Каникросс и походы"
+   ],
+   [
+    "🥏",
+    "Фрисби",
+    "Любимая игра аусси"
+   ],
+   [
+    "🧩",
+    "Игрушка-головоломка",
+    "Чтобы не скучал дома"
+   ],
+   [
+    "🏁",
+    "Набор для аджилити",
+    "Барьеры и слалом"
+   ],
+   [
+    "🐾",
+    "Ошейник",
+    "Под размер аусси"
+   ]
+  ]
+ },
+ "Чихуахуа": {
+  "tag": "чихуахуа",
+  "about": [
+   "Чихуахуа — самая маленькая порода в мире, родом из Мексики. Названа по мексиканскому штату Чиуауа, где таких собачек нашли в XIX веке.",
+   "Маленькая только снаружи: смелая, живая, с характером. Сильно привязывается к хозяину, ревнует его к другим собакам и громко сообщает обо всём, что происходит за дверью.",
+   "Хорошо живёт в квартире и в путешествиях — её можно взять с собой в сумке-переноске. Мёрзнет, поэтому зимой нужна одежда. С маленькими детьми надо быть осторожнее: собака хрупкая.",
+   "Стандарт оценивает только вес — от 1,5 до 3 кг. Бывают длинношёрстные и гладкошёрстные, окрас любой, кроме мраморного. Голова «яблоком» — визитная карточка породы."
+  ],
+  "traits": {
+   "size": "Миниатюрная",
+   "height": "15–23 см",
+   "weight": "1,5–3 кг",
+   "minutesPerDay": 30,
+   "energy": 3,
+   "smarts": 3,
+   "beginner": 4,
+   "alone": 2,
+   "flat": 5,
+   "kids": 2,
+   "grooming": 1,
+   "forWhom": [
+    "Жителям квартир, в том числе небольших",
+    "Тем, кто хочет брать собаку с собой в поездки",
+    "Пожилым людям и тем, кто мало гуляет"
+   ],
+   "notFor": [
+    "Семьям с малышами — собака хрупкая",
+    "Тем, кто подолгу не бывает дома",
+    "Если раздражает лай"
+   ]
+  },
+  "goods": [
+   [
+    "🧥",
+    "Комбинезон",
+    "Чихуахуа мёрзнут"
+   ],
+   [
+    "👜",
+    "Сумка-переноска",
+    "Для поездок и метро"
+   ],
+   [
+    "🛏",
+    "Домик-лежанка",
+    "Любят прятаться"
+   ],
+   [
+    "🦮",
+    "Шлейка XS",
+    "Безопаснее ошейника"
+   ],
+   [
+    "🦷",
+    "Зубная паста",
+    "Мелким породам важно"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/chihuahua_0.jpg",
+    "Чихуахуа",
+    "Lilly M",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Chihuahua_01_K.jpg"
+   ],
+   [
+    "assets/breeds/chihuahua_1.jpg",
+    "Какие бывают окрасы?",
+    "Canarian",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Chihuahua_long-haired_red_sable.jpg"
+   ],
+   [
+    "assets/breeds/chihuahua_2.jpg",
+    "Интерчемпион на выставке в Швеции",
+    "Svenska Mässan",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Grupp_9,_CHIHUAHUA,_KORTH%C3%85RIG,_C.I.B._DK_UCH_EE_CH_FI_UCH_HR_CH_SE_UCH_Jamie-Lynn%E2%80%99s_Gambling_with_Hearts_(24227702781).jpg"
+   ],
+   [
+    "assets/breeds/chihuahua_3.jpg",
+    "Втроём веселее",
+    "Caterinarufo",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:Chihuahuas-_Holly,_Nina,_Doralice.jpg"
+   ],
+   [
+    "assets/breeds/chihuahua_4.jpg",
+    "На World Dog Show в Амстердаме",
+    "Ymnes",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:World_Dog_Show,_Amsterdam,_2018_-_31.JPG"
+   ],
+   [
+    "assets/breeds/chihuahua_5.jpg",
+    "Щенок-длинношёрстный",
+    "Userid42",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Watson_-_Chihuahua_puppy.jpg"
+   ],
+   [
+    "assets/breeds/chihuahua_6.jpg",
+    "Маленький, да удаленький",
+    "PupKatPhotography",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Chihuahua_%26_Doberman_Pup.jpg"
+   ],
+   [
+    "assets/breeds/chihuahua_7.jpg",
+    "Путешествовать — легко",
+    "Ericamack1986",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Chihuahua_in_car.jpg"
+   ]
+  ]
+ },
+ "Йоркширский терьер": {
+  "tag": "йорк",
+  "about": [
+   "Йоркширский терьер появился в Англии, в графстве Йоркшир, в XIX веке. Его предки ловили крыс на фабриках и в шахтах, а потом йорк стал любимцем городских дам.",
+   "Внутри маленького пёсика — настоящий терьер: смелый, любопытный и упрямый. Весёлый, ласковый, любит играть и быть в центре внимания.",
+   "Отлично подходит для квартиры, почти не линяет, но шерсть растёт постоянно — нужны стрижка и регулярное расчёсывание. Хорошо уживается с детьми постарше.",
+   "По стандарту вес до 3,2 кг. Шерсть длинная, прямая и шелковистая, окрас — тёмный стально-голубой с ярким рыжим подпалом. Щенки рождаются чёрными и светлеют с возрастом."
+  ],
+  "traits": {
+   "size": "Миниатюрная",
+   "height": "около 20 см",
+   "weight": "до 3,2 кг",
+   "minutesPerDay": 40,
+   "energy": 3,
+   "smarts": 4,
+   "beginner": 4,
+   "alone": 2,
+   "flat": 5,
+   "kids": 3,
+   "grooming": 4,
+   "forWhom": [
+    "Жителям квартир",
+    "Тем, кому важно, чтобы собака не линяла",
+    "Тем, кто готов ухаживать за шерстью или ходить к грумеру"
+   ],
+   "notFor": [
+    "Тем, кто не хочет возиться с шерстью",
+    "Семьям с малышами — собака маленькая и хрупкая",
+    "Если собака будет подолгу одна"
+   ]
+  },
+  "goods": [
+   [
+    "✂️",
+    "Груминг-набор",
+    "Шерсть растёт всегда"
+   ],
+   [
+    "🎀",
+    "Резинки и бантики",
+    "Чтобы чёлка не мешала"
+   ],
+   [
+    "🧴",
+    "Шампунь для длинной шерсти",
+    "Чтобы не путалась"
+   ],
+   [
+    "🧥",
+    "Комбинезон",
+    "Йорки мёрзнут"
+   ],
+   [
+    "🦮",
+    "Шлейка XS",
+    "Безопаснее ошейника"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/yorkie_0.jpg",
+    "Йорк",
+    "Wikimedia Commons",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Yorkshire_Terrier_Dog_Show1.jpg"
+   ],
+   [
+    "assets/breeds/yorkie_1.jpg",
+    "Шерсть до пола",
+    "Dagur Brynjólfsson",
+    "CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:Yorkshire_Terrier_at_show.jpg"
+   ],
+   [
+    "assets/breeds/yorkie_2.jpg",
+    "Чемпион Норвегии и Швеции",
+    "Svenska Mässan",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Grupp_3,_YORKSHIRETERRIER,_NO_UCH_SE_UCH_Oxzar_Amazing_Bel%E2%80%99s_Toffy_(24310212305).jpg"
+   ],
+   [
+    "assets/breeds/yorkie_3.jpg",
+    "Чемпион на Philippine Circuit",
+    "Wikimedia Commons",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Yorkshire_Terrier_Philippine_Circuit_Show_Champion1.jpg"
+   ],
+   [
+    "assets/breeds/yorkie_4.jpg",
+    "Целый помёт",
+    "Vyacheslav Bukharov",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Yorkshire_Terrier_puppies-1.JPG"
+   ],
+   [
+    "assets/breeds/yorkie_5.jpg",
+    "Щенок, 9 недель",
+    "Sciencia58",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Yorkshire_Terrier_Welpe_9_Wochen.jpg"
+   ],
+   [
+    "assets/breeds/yorkie_6.jpg",
+    "Модница",
+    "Lilly M",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Yorkshire_terrier_R_001.jpg"
+   ],
+   [
+    "assets/breeds/yorkie_7.jpg",
+    "Улыбка йорка",
+    "LFerreira-WMF",
+    "CC BY 4.0",
+    "https://commons.wikimedia.org/wiki/File:Yorkshire_Terrier_with_Cherry_Blossoms.jpg"
+   ]
+  ]
+ },
+ "Немецкий шпиц": {
+  "tag": "шпиц",
+  "about": [
+   "Немецкий шпиц — одна из древнейших пород Европы. В FCI это одна порода в пяти размерах: вольфшпиц (кеесхонд), большой, средний, малый и той — его в мире называют померанским шпицем.",
+   "Весёлые, бодрые, преданные собаки. Шпиц чуток к чужим, хорошо сторожит дом и звонко лает. Легко учится, любит играть и быть рядом с хозяином.",
+   "Малые и тои хорошо живут в квартире, большим шпицам и вольфшпицам нужно больше прогулок. Главная забота — пышная двойная шерсть: её нужно регулярно вычёсывать, особенно в линьку.",
+   "Рост по стандарту: вольфшпиц 43–55 см, большой 42–50, средний 30–38, малый 23–29, той 18–22 см. Окрасов много — белый, чёрный, коричневый, оранжевый, серый, кремовый и другие."
+  ],
+  "traits": {
+   "size": "От миниатюрной до средней",
+   "height": "18–55 см",
+   "weight": "1,5–30 кг",
+   "minutesPerDay": 45,
+   "energy": 3,
+   "smarts": 4,
+   "beginner": 4,
+   "alone": 2,
+   "flat": 4,
+   "kids": 3,
+   "grooming": 4,
+   "forWhom": [
+    "Жителям квартир (тои и малые)",
+    "Тем, кто любит ухаживать за шерстью",
+    "Семьям с детьми — шпицы игривые"
+   ],
+   "notFor": [
+    "Если раздражает лай",
+    "Тем, кто не готов вычёсывать шерсть",
+    "Если собака будет подолгу одна"
+   ]
+  },
+  "goods": [
+   [
+    "🪮",
+    "Пуходёрка",
+    "Для пышной шерсти"
+   ],
+   [
+    "🧴",
+    "Спрей для расчёсывания",
+    "Без колтунов"
+   ],
+   [
+    "✂️",
+    "Груминг шпица",
+    "Стрижка «под мишку»"
+   ],
+   [
+    "🧸",
+    "Игрушка-пищалка",
+    "Шпицы любят играть"
+   ],
+   [
+    "🦮",
+    "Шлейка",
+    "Не мнёт воротник"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/spitz_0.jpg",
+    "Шпиц",
+    "Rob Hanson",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Pomeranian_orange-sable_Coco.jpg"
+   ],
+   [
+    "assets/breeds/spitz_1.jpg",
+    "Резервный Best in Show на World Dog Show 2026",
+    "Erin Brierley",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:World_Dog_Show_2026,_Bologna,_Italy_(55332653946).jpg"
+   ],
+   [
+    "assets/breeds/spitz_2.jpg",
+    "Последние штрихи перед рингом",
+    "Ed Schipul",
+    "CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:Handler_and_pom.jpg"
+   ],
+   [
+    "assets/breeds/spitz_3.jpg",
+    "Какие бывают окрасы?",
+    "SheltieBoy",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:AKC_Pomeranian_Dog_Show_2011.jpg"
+   ],
+   [
+    "assets/breeds/spitz_4.jpg",
+    "Вдвоём веселее",
+    "Adelaidasofia",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Pawliday_Inn_Pet_Resort_24.JPG"
+   ],
+   [
+    "assets/breeds/spitz_5.jpg",
+    "Прогулка по городу",
+    "Lusi Lindwurm",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:F20-254_dogwalk.jpg"
+   ],
+   [
+    "assets/breeds/spitz_6.jpg",
+    "На пляже",
+    "The best is great",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:Bella_at_the_beach.jpg"
+   ],
+   [
+    "assets/breeds/spitz_7.jpg",
+    "Друг детства, начало XX века",
+    "Sam Hood",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:SLNSW_9603_Tiny_child_with_Pomeranian_dog.jpg"
+   ]
+  ]
+ },
+ "Лабрадор-ретривер": {
+  "tag": "лабрадор",
+  "about": [
+   "Лабрадор-ретривер родом с острова Ньюфаундленд, а как порода сложился в Англии. Его предки помогали рыбакам вытаскивать сети, а охотникам — приносить дичь из воды.",
+   "Добрый, общительный, весёлый и очень надёжный. Лабрадор любит людей, детей и других собак, легко учится и обожает воду. Охранник из него никакой — он рад всем.",
+   "Отличный семейный пёс, но ему нужны движение и занятия: без нагрузки скучает и полнеет. Лабрадоры склонны к лишнему весу — следите за кормом и лакомствами.",
+   "По стандарту рост кобелей 56–57 см, сук 54–56 см. Окрасы: чёрный, палевый (от светло-кремового до рыжего) и печёночный, он же шоколадный. Шерсть короткая, густая, с подшёрстком."
+  ],
+  "traits": {
+   "size": "Крупная",
+   "height": "54–57 см",
+   "weight": "25–36 кг",
+   "minutesPerDay": 90,
+   "energy": 4,
+   "smarts": 5,
+   "beginner": 5,
+   "alone": 2,
+   "flat": 3,
+   "kids": 5,
+   "grooming": 2,
+   "forWhom": [
+    "Семьям с детьми",
+    "Тем, кто много гуляет, любит воду и природу",
+    "Новичкам — лабрадор послушный и дружелюбный"
+   ],
+   "notFor": [
+    "Тем, кому нужен охранник",
+    "Если собака будет подолгу одна",
+    "Тем, кто готов гулять 15–20 минут в день"
+   ]
+  },
+  "goods": [
+   [
+    "🎾",
+    "Апорт и мячи",
+    "Ретриверы любят приносить"
+   ],
+   [
+    "🧩",
+    "Медленная миска",
+    "Против переедания"
+   ],
+   [
+    "🦺",
+    "Жилет для плавания",
+    "Для воды и лодки"
+   ],
+   [
+    "🪮",
+    "Фурминатор",
+    "Для линьки"
+   ],
+   [
+    "🛏",
+    "Большая лежанка",
+    "Размер L–XL"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/labrador_0.jpg",
+    "Лабрадор",
+    "Skansken",
+    "CC BY 3.0",
+    "https://commons.wikimedia.org/wiki/File:Labrador_Retriever_-_Yellow.JPG"
+   ],
+   [
+    "assets/breeds/labrador_1.jpg",
+    "Какие бывают окрасы?",
+    "Rob Hanson",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Labrador_Retriever_chocolate_Hershey_sit.jpg"
+   ],
+   [
+    "assets/breeds/labrador_2.jpg",
+    "Апорт из воды — его стихия",
+    "Boaworm",
+    "CC BY 3.0",
+    "https://commons.wikimedia.org/wiki/File:Labrador_Retriever_Nessie_Water.JPG"
+   ],
+   [
+    "assets/breeds/labrador_3.jpg",
+    "Аджилити: слалом",
+    "A. Buser",
+    "CC BY-SA 3.0 ch",
+    "https://commons.wikimedia.org/wiki/File:Agility_-_Slalom_6.jpg"
+   ],
+   [
+    "assets/breeds/labrador_4.jpg",
+    "Собака-помощник",
+    "Augustinperlinpinpin",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:Labrador_retriever_de_travail.jpg"
+   ],
+   [
+    "assets/breeds/labrador_5.jpg",
+    "Первая выставка",
+    "IDS.photos",
+    "CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:Coming_5th_at_first_dog_show_(2280826917).jpg"
+   ],
+   [
+    "assets/breeds/labrador_6.jpg",
+    "Щенок, 12 недель",
+    "Rob Hanson",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Choclolate_Labrador_Retriever_puppy_12_weeks.jpg"
+   ],
+   [
+    "assets/breeds/labrador_7.jpg",
+    "Снег — тоже радость",
+    "Original author Hand, edit by Pharaoh Hound",
+    "CC BY 2.5",
+    "https://commons.wikimedia.org/wiki/File:Labrador_Retriever_snow.jpg"
+   ]
+  ]
+ },
+ "Немецкая овчарка": {
+  "tag": "немецкая_овчарка",
+  "about": [
+   "Немецкая овчарка выведена в Германии в конце XIX века ротмистром Максом фон Штефаницем. Задумывалась как рабочая пастушья собака, а стала самой известной служебной породой мира.",
+   "Умная, уравновешенная, смелая и очень преданная. Отлично учится, любит работать с человеком, хорошо охраняет. Служит в полиции, армии, спасательных отрядах и как собака-поводырь.",
+   "Овчарке нужны воспитание, ежедневные занятия и долгие прогулки. Подойдёт и для частного дома, и для квартиры — если хватает нагрузки. Линяет обильно.",
+   "Рост кобелей 60–65 см и вес 30–40 кг, сук — 55–60 см и 22–32 кг. Бывают короткошёрстные и длинношёрстные. Окрасы: чёрный с рыжим подпалом, зонарный серый, чёрный."
+  ],
+  "traits": {
+   "size": "Крупная",
+   "height": "55–65 см",
+   "weight": "22–40 кг",
+   "minutesPerDay": 120,
+   "energy": 4,
+   "smarts": 5,
+   "beginner": 3,
+   "alone": 2,
+   "flat": 3,
+   "kids": 4,
+   "grooming": 3,
+   "forWhom": [
+    "Тем, кому нужна собака-охранник и друг",
+    "Тем, кто готов заниматься дрессировкой и спортом",
+    "Жителям частного дома"
+   ],
+   "notFor": [
+    "Тем, кто не готов к ежедневному воспитанию",
+    "Если собака будет подолгу одна",
+    "Если не хочется убирать шерсть"
+   ]
+  },
+  "goods": [
+   [
+    "🦮",
+    "Шлейка для работы",
+    "Тренировки и прогулки"
+   ],
+   [
+    "🎯",
+    "Мотиватор-канат",
+    "Для дрессировки"
+   ],
+   [
+    "🪮",
+    "Фурминатор",
+    "Сильно линяет"
+   ],
+   [
+    "🦴",
+    "Прочные игрушки",
+    "Для крепких челюстей"
+   ],
+   [
+    "📏",
+    "Поводок-рулетка XL",
+    "Для крупных собак"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/gsd_0.jpg",
+    "Немецкая овчарка",
+    "Hans Kemperman , Pixabay",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:German-shepherd-4040871920._(2).jpg"
+   ],
+   [
+    "assets/breeds/gsd_1.jpg",
+    "Ринг на Вестминстерской выставке",
+    "Flickr user IsiaT",
+    "CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:German_Shepherds_WKC_dogshow.jpg"
+   ],
+   [
+    "assets/breeds/gsd_2.jpg",
+    "На службе в полиции",
+    "Noah Wulf",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Santa_Barbara_County_Sheriff_K9_Magnum.jpg"
+   ],
+   [
+    "assets/breeds/gsd_3.jpg",
+    "Аджилити: прыжок",
+    "A. Buser",
+    "CC BY-SA 3.0 ch",
+    "https://commons.wikimedia.org/wiki/File:Agility_-_Sprung_Sch%C3%A4fer_1.jpg"
+   ],
+   [
+    "assets/breeds/gsd_4.jpg",
+    "Какие бывают окрасы?",
+    "Yama Zsuzsanna Márkus",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:Black-german-shepherd-29944091920.jpg"
+   ],
+   [
+    "assets/breeds/gsd_5.jpg",
+    "Длинношёрстная разновидность",
+    "Primrose2017",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Long-haired_German_shepherd_dog.jpg"
+   ],
+   [
+    "assets/breeds/gsd_6.jpg",
+    "Выставка в Аделаиде",
+    "gomagoti",
+    "CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:German_Shepherd_Judjing,_Royal_Adelaide_Show_2014_(15048147398).jpg"
+   ],
+   [
+    "assets/breeds/gsd_7.jpg",
+    "Щенок",
+    "Unomano",
+    "CC BY 3.0",
+    "https://commons.wikimedia.org/wiki/File:German_shepherd_puppy.jpg"
+   ]
+  ]
+ },
+ "Французский бульдог": {
+  "tag": "фрэнчи",
+  "about": [
+   "Французский бульдог появился во Франции в XIX веке: маленьких бульдогов привезли из Англии кружевницы, а в Париже порода стала модной у художников и богемы.",
+   "Весёлый, ласковый и немного упрямый компаньон. Обожает хозяина, ладит с детьми и другими животными, редко лает. Отличный пёс для города.",
+   "Много гулять не нужно, но жару фрэнчи переносят плохо: короткая морда мешает дышать. Важно следить за весом, складками на морде и дыханием. Плавать не умеет — у воды нужен присмотр.",
+   "По стандарту вес от 8 до 14 кг, рост кобелей 27–35 см, сук 24–32 см. Уши «летучей мыши», короткая гладкая шерсть. Окрасы: палевый, тигровый, с белыми пятнами или без."
+  ],
+  "traits": {
+   "size": "Малая",
+   "height": "24–35 см",
+   "weight": "8–14 кг",
+   "minutesPerDay": 30,
+   "energy": 2,
+   "smarts": 3,
+   "beginner": 5,
+   "alone": 3,
+   "flat": 5,
+   "kids": 5,
+   "grooming": 1,
+   "forWhom": [
+    "Жителям квартир",
+    "Новичкам",
+    "Тем, кто не готов к долгим прогулкам",
+    "Семьям с детьми"
+   ],
+   "notFor": [
+    "Жителям жарких мест без кондиционера",
+    "Тем, кто хочет бегать с собакой",
+    "Если важны недорогие ветеринарные расходы"
+   ]
+  },
+  "goods": [
+   [
+    "❄️",
+    "Охлаждающий коврик",
+    "Фрэнчи плохо переносят жару"
+   ],
+   [
+    "🧥",
+    "Комбинезон",
+    "Короткая шерсть"
+   ],
+   [
+    "🧻",
+    "Салфетки для складок",
+    "Уход за мордой"
+   ],
+   [
+    "🦮",
+    "Шлейка",
+    "Не давит на горло"
+   ],
+   [
+    "🛏",
+    "Лежанка",
+    "Любят поспать"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/frenchie_0.jpg",
+    "Фрэнчи",
+    "danny O.",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:French_Bulldog_brindle_standing.jpg"
+   ],
+   [
+    "assets/breeds/frenchie_1.jpg",
+    "Какие бывают окрасы?",
+    "User:Frosya a",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D1%83%D0%B7%D1%81%D0%BA%D0%B8%D0%B5_%D0%B1%D1%83%D0%BB%D1%8C%D0%B4%D0%BE%D0%B3%D0%B8_2013-09-02_11-36.JPG"
+   ],
+   [
+    "assets/breeds/frenchie_2.jpg",
+    "Best in Show на выставке Кот-Баск",
+    "Cotebasque.es",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Best_in_Show_french_bulldog_Cote_Basque.jpg"
+   ],
+   [
+    "assets/breeds/frenchie_3.jpg",
+    "На национальной выставке",
+    "Maria Tsveshko",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:French_bulldog_on_local_national_club_dog_show_russia_moscow_2020.jpg"
+   ],
+   [
+    "assets/breeds/frenchie_4.jpg",
+    "Плавать — только в жилете",
+    "W.carter",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:Two_French_bulldogs_swimming_in_life_jackets.jpg"
+   ],
+   [
+    "assets/breeds/frenchie_5.jpg",
+    "Мама и щенки",
+    "zanerudovica",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:French_Bulldog_with_puppies.jpg"
+   ],
+   [
+    "assets/breeds/frenchie_6.jpg",
+    "Фрэнчи в Париже",
+    "Reinhold Möller Ermell",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Franz%C3%B6sische_Bulldogge_in_Paris-20060505-RM-100032.jpg"
+   ],
+   [
+    "assets/breeds/frenchie_7.jpg",
+    "В трамвае с хозяином",
+    "Basotxerri",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Vitoria_-_Tranv%C3%ADa_-_Perro_01.jpg"
+   ]
+  ]
+ },
+ "Вельш-корги-пемброк": {
+  "tag": "корги",
+  "about": [
+   "Вельш-корги-пемброк — пастушья собака из Уэльса. Невысокий рост позволял корги подгонять скот, покусывая коров за ноги и уворачиваясь от копыт. Порода прославилась как любимица королевы Елизаветы II.",
+   "Весёлый, умный, общительный и очень энергичный. Корги любит работу и игры, быстро учится, хорошо ладит с детьми. Может по-пастушьи «подгонять» домашних и прихватывать за пятки.",
+   "Живёт и в квартире, и в доме, но нуждается в активных прогулках и занятиях. Склонен к полноте. Длинная спина — береги от прыжков с высоты и лестниц в щенячестве. Линяет обильно.",
+   "Рост 25–30 см, вес кобелей 10–12 кг, сук 9–11 кг. Окрасы: рыжий, соболиный, палевый, чёрно-подпалый, с белыми отметинами или без. Хвост от рождения часто короткий."
+  ],
+  "traits": {
+   "size": "Малая",
+   "height": "25–30 см",
+   "weight": "9–12 кг",
+   "minutesPerDay": 60,
+   "energy": 4,
+   "smarts": 5,
+   "beginner": 4,
+   "alone": 3,
+   "flat": 4,
+   "kids": 4,
+   "grooming": 3,
+   "forWhom": [
+    "Активным семьям с детьми",
+    "Жителям квартир, если много гулять",
+    "Тем, кто хочет заниматься с собакой спортом"
+   ],
+   "notFor": [
+    "Если не хочется убирать шерсть",
+    "Тем, кто гуляет мало — корги толстеет",
+    "Если раздражает лай"
+   ]
+  },
+  "goods": [
+   [
+    "🪮",
+    "Фурминатор",
+    "Корги сильно линяют"
+   ],
+   [
+    "🪜",
+    "Пандус для дивана",
+    "Беречь спину"
+   ],
+   [
+    "🧩",
+    "Игрушка-головоломка",
+    "Умной собаке"
+   ],
+   [
+    "🎾",
+    "Мячи",
+    "Для активных игр"
+   ],
+   [
+    "🦮",
+    "Шлейка",
+    "Не давит на шею"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/corgi_0.jpg",
+    "Корги",
+    "Marsiyanka",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Pembroke_Welsh_Corgi_dog.jpg"
+   ],
+   [
+    "assets/breeds/corgi_1.jpg",
+    "На выставке",
+    "Oleg Bor",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Welsh_Corgi_Pembroke._St._Petersburg.jpg"
+   ],
+   [
+    "assets/breeds/corgi_2.jpg",
+    "Аджилити",
+    "Ron Armstrong",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Pembroke_Welsh_Corgi_agility.jpg"
+   ],
+   [
+    "assets/breeds/corgi_3.jpg",
+    "Какие бывают окрасы?",
+    "Maxyma",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Corgi_Pembroke_tricolor.jpg"
+   ],
+   [
+    "assets/breeds/corgi_4.jpg",
+    "Щенок и взрослый",
+    "Magen Peters",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Corgi_puppy_and_adult.jpg"
+   ],
+   [
+    "assets/breeds/corgi_5.jpg",
+    "На полной скорости",
+    "Bernard Spragg. NZ",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:At_full_speed._(9291735530).jpg"
+   ],
+   [
+    "assets/breeds/corgi_6.jpg",
+    "День на пляже",
+    "Bernard Spragg. NZ",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:Gracie.Day_at_the_beach._(20539043889).jpg"
+   ],
+   [
+    "assets/breeds/corgi_7.jpg",
+    "Первый снег",
+    "Cmalaspina",
+    "Public domain",
+    "https://commons.wikimedia.org/wiki/File:CorgiRunning.jpg"
+   ]
+  ]
+ },
+ "Сибирский хаски": {
+  "tag": "хаски",
+  "about": [
+   "Сибирский хаски — ездовая собака народов Чукотки. В начале XX века хаски привезли на Аляску, а в 1925 году упряжки доставили лекарство от дифтерии в город Ном — эта история прославила породу.",
+   "Дружелюбный, весёлый, независимый и очень выносливый. Хаски любит людей и других собак, поэтому охранник из него плохой. Склонен к побегам и охоте на мелких животных.",
+   "Хаски нужно много двигаться — бег, велосипед, ездовой спорт. В жаре ему тяжело. Без нагрузки воет, роет и разрушает квартиру. Отпускать без поводка в городе опасно.",
+   "Рост кобелей 53,5–60 см и вес 20,5–28 кг, сук — 50,5–56 см и 15,5–23 кг. Окрасы любые, от чёрного до чисто-белого. Глаза голубые, карие или разные."
+  ],
+  "traits": {
+   "size": "Средняя",
+   "height": "50–60 см",
+   "weight": "15–28 кг",
+   "minutesPerDay": 120,
+   "energy": 5,
+   "smarts": 3,
+   "beginner": 2,
+   "alone": 2,
+   "flat": 2,
+   "kids": 4,
+   "grooming": 3,
+   "forWhom": [
+    "Любителям бега, велосипеда и ездового спорта",
+    "Жителям частного дома с надёжным забором",
+    "Тем, кто живёт в прохладном климате"
+   ],
+   "notFor": [
+    "Тем, кто ждёт беспрекословного послушания",
+    "Если собака будет подолгу одна",
+    "Тем, кто держит кошек, кроликов и птиц"
+   ]
+  },
+  "goods": [
+   [
+    "🛷",
+    "Ездовая шлейка",
+    "Каникросс и нарты"
+   ],
+   [
+    "🚲",
+    "Велоспрингер",
+    "Бег у велосипеда"
+   ],
+   [
+    "🪮",
+    "Пуходёрка",
+    "Обильная линька"
+   ],
+   [
+    "🦴",
+    "Прочные игрушки",
+    "Чтобы не грыз мебель"
+   ],
+   [
+    "📍",
+    "GPS-трекер",
+    "Хаски любят убегать"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/husky_0.jpg",
+    "Хаски",
+    "daveynin",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:A_Kennel_Assoc._Dog_Show.jpg"
+   ],
+   [
+    "assets/breeds/husky_1.jpg",
+    "Чемпионат Европы по ездовому спорту",
+    "Isiwal",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Inzell_2017_Kat_A1_Daniela_Bigalke-9504.jpg"
+   ],
+   [
+    "assets/breeds/husky_2.jpg",
+    "Финал группы на выставке MyDOG в Швеции",
+    "Svenska Mässan",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Grupp_5_SIBERIAN_HUSKY,_Snowmist_A_Gamble_With_Destiny_(23919308839).jpg"
+   ],
+   [
+    "assets/breeds/husky_3.jpg",
+    "Глаза разного цвета",
+    "user:Przykuta, corrected by Pharaoh Hound",
+    "CC BY 2.5",
+    "https://commons.wikimedia.org/wiki/File:Siberian_Husky_heterchromia_edit.jpg"
+   ],
+   [
+    "assets/breeds/husky_4.jpg",
+    "Какие бывают окрасы?",
+    "milanonegro (Pixabay)",
+    "CC0",
+    "https://commons.wikimedia.org/wiki/File:Siberian-husky-1291343_1920.jpg"
+   ],
+   [
+    "assets/breeds/husky_5.jpg",
+    "Движение в ринге",
+    "Wojciech Pędzich",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Husky_syberyjski,_2021_02.jpg"
+   ],
+   [
+    "assets/breeds/husky_6.jpg",
+    "Упряжка в семь собак",
+    "Isiwal",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Inzell_2017_Kat_unlimited_Krzystof_JANECKI-9523.jpg"
+   ],
+   [
+    "assets/breeds/husky_7.jpg",
+    "Щенок, 5 недель",
+    "maforget",
+    "CC BY-SA 2.5",
+    "https://commons.wikimedia.org/wiki/File:Siberian_husky_at_5_weeks-01.jpg"
+   ]
+  ]
+ },
+ "Джек-рассел-терьер": {
+  "tag": "джек_рассел",
+  "about": [
+   "Джек-рассел-терьер появился в Англии благодаря священнику Джону Расселу — страстному охотнику на лис. Окончательно порода сложилась в Австралии, а в FCI её страна — Великобритания.",
+   "Энергичный, смелый, азартный и очень умный терьер. Неутомим в играх, обожает копать и гоняться за всем, что движется. Весёлый и ласковый с хозяевами.",
+   "Джеку нужно много движения и занятий — аджилити, фрисби, долгие прогулки. От скуки становится разрушителем. Может спорить с другими собаками и охотиться на кошек.",
+   "Рост 25–30 см, вес около 1 кг на каждые 5 см роста — то есть 5–6 кг. Окрас преимущественно белый с рыжими или чёрными отметинами. Шерсть гладкая, жёсткая или промежуточная (брокен)."
+  ],
+  "traits": {
+   "size": "Малая",
+   "height": "25–30 см",
+   "weight": "5–6 кг",
+   "minutesPerDay": 90,
+   "energy": 5,
+   "smarts": 4,
+   "beginner": 2,
+   "alone": 2,
+   "flat": 3,
+   "kids": 4,
+   "grooming": 2,
+   "forWhom": [
+    "Активным людям и семьям со школьниками",
+    "Тем, кто хочет заниматься аджилити и фрисби",
+    "Любителям загородных прогулок"
+   ],
+   "notFor": [
+    "Тем, кто ждёт спокойную диванную собаку",
+    "Если дома кошки и грызуны",
+    "Если собака будет подолгу одна"
+   ]
+  },
+  "goods": [
+   [
+    "🥏",
+    "Фрисби",
+    "Для активных игр"
+   ],
+   [
+    "🧩",
+    "Игрушка-головоломка",
+    "Против скуки"
+   ],
+   [
+    "🎾",
+    "Мячи",
+    "Неутомимым"
+   ],
+   [
+    "🦴",
+    "Прочные игрушки",
+    "Терьеры всё грызут"
+   ],
+   [
+    "🦮",
+    "Шлейка",
+    "Тянет на поводке"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/jrt_0.jpg",
+    "Джек-рассел",
+    "Plank",
+    "CC BY 3.0",
+    "https://commons.wikimedia.org/wiki/File:Jack_Russell_Terrier_1.jpg"
+   ],
+   [
+    "assets/breeds/jrt_1.jpg",
+    "Поймал!",
+    "Emery Way",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Jack_Russell_catching_ball.jpg"
+   ],
+   [
+    "assets/breeds/jrt_2.jpg",
+    "Аджилити: прыжок",
+    "A. Buser",
+    "CC BY-SA 3.0 ch",
+    "https://commons.wikimedia.org/wiki/File:Agility_-_Sprung_Jack_Russell_1.jpg"
+   ],
+   [
+    "assets/breeds/jrt_3.jpg",
+    "На выставке в Катовице",
+    "Lilly M",
+    "CC BY-SA 2.5",
+    "https://commons.wikimedia.org/wiki/File:Jack_russell_terrier_g%C5%82owa_LM.jpg"
+   ],
+   [
+    "assets/breeds/jrt_4.jpg",
+    "Какая бывает шерсть?",
+    "Laviolettajack",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Smooth_Jack_Russell_Terrier.jpg"
+   ],
+   [
+    "assets/breeds/jrt_5.jpg",
+    "Бег по пляжу",
+    "Steve-65",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Jack_Russell_Terrier_%26_Rainbow.JPG"
+   ],
+   [
+    "assets/breeds/jrt_6.jpg",
+    "Вдвоём веселее",
+    "Steve-65",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Jack_Russell_Puppies.jpg"
+   ],
+   [
+    "assets/breeds/jrt_7.jpg",
+    "Щенок",
+    "DuncanMcC",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Skipper_the_rough-coat_Jack_Russell_Terrier.jpg"
+   ]
+  ]
+ },
+ "Русский той": {
+  "tag": "русский_той",
+  "about": [
+   "Русский той — российская порода. Её вывели в Москве в середине XX века из английских той-терьеров, а длинношёрстную разновидность получили в 1958 году. В FCI у неё стандарт № 352.",
+   "Изящная, подвижная и очень привязанная к хозяину собачка. Весёлая, чуткая, легко учится. С чужими бывает настороженной и звонко лает.",
+   "Идеальна для квартиры и поездок, к лотку приучается. Хрупкая — не любит грубых игр, мёрзнет зимой. С малышами нужен присмотр.",
+   "Рост 20–28 см, вес до 3 кг. Бывают гладкошёрстные и длинношёрстные с красивыми очёсами на ушах. Окрасы: чёрный, коричневый, голубой с подпалом, рыжий, палевый."
+  ],
+  "traits": {
+   "size": "Миниатюрная",
+   "height": "20–28 см",
+   "weight": "до 3 кг",
+   "minutesPerDay": 30,
+   "energy": 3,
+   "smarts": 4,
+   "beginner": 4,
+   "alone": 2,
+   "flat": 5,
+   "kids": 2,
+   "grooming": 1,
+   "forWhom": [
+    "Жителям квартир",
+    "Пожилым людям и тем, кто мало гуляет",
+    "Тем, кто много путешествует"
+   ],
+   "notFor": [
+    "Семьям с маленькими детьми",
+    "Если раздражает лай",
+    "Тем, кто подолгу не бывает дома"
+   ]
+  },
+  "goods": [
+   [
+    "🧥",
+    "Комбинезон",
+    "Тои мёрзнут"
+   ],
+   [
+    "👜",
+    "Сумка-переноска",
+    "Для поездок"
+   ],
+   [
+    "🛏",
+    "Домик-лежанка",
+    "Тёплое место"
+   ],
+   [
+    "🦮",
+    "Шлейка XS",
+    "Безопаснее ошейника"
+   ],
+   [
+    "🚽",
+    "Лоток",
+    "Можно приучить"
+   ]
+  ],
+  "photos": [
+   [
+    "assets/breeds/toy_0.jpg",
+    "Русский той",
+    "Rus-toy-dog",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9_%D1%82%D0%BE%D0%B9_%D1%80%D1%8B%D0%B6%D1%8B%D0%B9_%D1%81_%D1%87%D0%B5%D1%80%D0%BD%D1%8C%D1%8E.jpg"
+   ],
+   [
+    "assets/breeds/toy_1.jpg",
+    "Длинношёрстный и гладкошёрстный",
+    "Ernst Vikne",
+    "CC BY-SA 2.0",
+    "https://commons.wikimedia.org/wiki/File:Russian_Toy_Terriers.jpg"
+   ],
+   [
+    "assets/breeds/toy_2.jpg",
+    "Чемпион Швеции",
+    "Svenska Mässan",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:RUSSKIY_TOY,_SL%C3%84TH%C3%85RIG,_SE_UCH_Gold_Standard_Smoothie_af_Aronia_(24182688612).jpg"
+   ],
+   [
+    "assets/breeds/toy_3.jpg",
+    "Лучший в породе на выставке MyDOG",
+    "Svenska Mässan",
+    "CC BY 2.0",
+    "https://commons.wikimedia.org/wiki/File:Grupp_9,_RUSSKIY_TOY,_L%C3%85NGH%C3%85RIG,_Toy_Angels_Be_My_Prince_(23942382249).jpg"
+   ],
+   [
+    "assets/breeds/toy_4.jpg",
+    "С кубком",
+    "Vetra61",
+    "CC BY-SA 4.0",
+    "https://commons.wikimedia.org/wiki/File:Rusk%C3%BD_toy_dlouhosrst%C3%BD_pes.jpg"
+   ],
+   [
+    "assets/breeds/toy_5.jpg",
+    "На выставке в Ченстохове",
+    "Przykuta",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Wystawa_w_Cz%C4%99stochowie_toy_rosyjski_09.10.10_p.jpg"
+   ],
+   [
+    "assets/breeds/toy_6.jpg",
+    "Модник в худи",
+    "Sofiya357",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:Russkiy_Toy.jpg"
+   ],
+   [
+    "assets/breeds/toy_7.jpg",
+    "Осенняя прогулка",
+    "Skest",
+    "CC BY-SA 3.0",
+    "https://commons.wikimedia.org/wiki/File:RusskiyToyAusgewachsen.JPG"
+   ]
+  ]
+ }
+}
